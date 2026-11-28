@@ -1,6 +1,20 @@
 {
     "editions": [
         {
+            "key": "2026-11-28",
+            "date": "2026-11-28",
+            "headline": "Launcher updates and weather refinements",
+            "intro": "I have released Civ13 Launcher 1.5.50. I have also merged new weather effects, including tornadoes and the ability for rare lightning ground strikes to start fires.",
+            "sections": [
+                {
+                    "title": "Gameplay and technical progress",
+                    "body": "I have merged several new gameplay elements, including the introduction of homing pigeons, a modular hair style editor for the razor, and improvements to quarrying workflows. I have also merged updates to house-plan design features and initial work on modular furniture. I am currently reviewing pull requests that aim to rework offshore oil from survey to export, and a proposal to introduce a new era of medicine featuring a treatment matrix and lab blood tests.\n\nOn the technical side, I have merged a series of optimizations to the continuous integration pipeline to balance shard duration and improve how the system handles policy results. I also merged an update to the Train Raid Hauler's movement and appearance, and addressed visual issues with upholstery overlays. I am also investigating an issue where thermal goggles may fail to display the correct sprite when inactive."
+                }
+            ],
+            "signoff": "Valithor",
+            "published_at": "2026-11-28T23:01:50+00:00"
+        },
+        {
             "key": "2026-11-27",
             "date": "2026-11-27",
             "headline": "Locomotive momentum and launcher updates",
