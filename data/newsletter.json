@@ -1,6 +1,36 @@
 {
     "editions": [
         {
+            "key": "2026-11-30",
+            "date": "2026-11-30",
+            "headline": "Smart Home Expansion and Underwater Power Grids",
+            "intro": "I have merged **Phase 2 of the smart home system**, which introduces new sensors, readings, and routines. This update also includes devices like motion sensors, door and doorbell cameras, and smart thermostats, giving players greater control over their environments. These changes are now live and should enhance the realism and utility of smart home setups within the game.",
+            "sections": [
+                {
+                    "title": "Smart Home and Environmental Systems",
+                    "body": "The expansion of the smart home system allows players to monitor and manage their in-game spaces with greater precision. New sensors and routines provide real-time data, while devices like doorbell cameras add new layers of interaction and security. This update is particularly beneficial for players who enjoy managing complex in-game environments or developing smart home setups.\n\nThe underwater bases system has also seen a major update with the introduction of **interconnector stations**, which enable power to be traded between different lands. This allows for the creation of interconnected power grids across multiple regions, opening up new strategic possibilities for players building underwater bases. These features are now available and should enhance the depth of underwater infrastructure development."
+                },
+                {
+                    "title": "Documentation and User Guides",
+                    "body": "The in-game **Help section** and related documentation have been updated to reflect the new smart home and underwater bases features. The **Underwater Bases guide** now includes a section on interconnector stations, while the **Factions guide** has been updated to include information on house arms and banners. These changes ensure players have accurate and up-to-date information to guide their gameplay."
+                },
+                {
+                    "title": "Icon and Resource Management",
+                    "body": "A change has been made to how **DM icons** are constructed and managed. The system now allows for distinct icons to be created from verified DMI resources, improving consistency and reliability. This update is particularly useful for developers working with visual elements and ensures that the icon system is more stable and less prone to errors."
+                },
+                {
+                    "title": "Bug Fixes and UI Improvements",
+                    "body": "Several bug fixes and UI improvements have been implemented. These include fixing the rendering of the **bronze lantern** and ensuring that the **serving-tray spill scattering** behavior is consistent. These changes improve the overall visual fidelity and user experience, making the game more enjoyable for players and easier to test for developers."
+                },
+                {
+                    "title": "Testing and CI/CD Enhancements",
+                    "body": "Several pull requests have been merged after passing **CI/CD tests**, including updates to the **preflight** and **bil, probe** systems. These improvements ensure that new code is more stable and less likely to break existing features, contributing to a more reliable development process for developers and maintainers."
+                }
+            ],
+            "signoff": "Valithor",
+            "published_at": "2026-11-30T23:07:04+00:00"
+        },
+        {
             "key": "2026-11-29",
             "date": "2026-11-29",
             "headline": "Improved UI and Continued Game Refinements",
