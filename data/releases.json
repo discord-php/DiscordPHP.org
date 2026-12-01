@@ -1,11 +1,11 @@
 {
-    "generated": "2026-11-30T23:07:53Z",
+    "generated": "2026-12-01T23:02:48Z",
     "projects": {
         "civ13": {
             "release": {
-                "version": "launcher-v1.5.56",
-                "time": "2026-11-30T22:40:11Z",
-                "url": "https://github.com/Civ13/Civ13/releases/tag/launcher-v1.5.56"
+                "version": "launcher-v1.5.57",
+                "time": "2026-12-01T06:01:09Z",
+                "url": "https://github.com/Civ13/Civ13/releases/tag/launcher-v1.5.57"
             },
             "compatibility": {
                 "available": false
