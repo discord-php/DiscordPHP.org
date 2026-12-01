@@ -1,6 +1,40 @@
 {
     "editions": [
         {
+            "key": "2026-12-01",
+            "date": "2026-12-01",
+            "headline": "Religion System Overhaul and Taboo Act Tracking",
+            "intro": "I have completed a major refactoring of the religion system, introducing a shared registry that allows faiths to be recognized across all regions within a shard group. This change means that a faith founded in one region is now visible and accessible in all other regions of the same shard, enhancing cross-regional interaction and cooperation. Alongside this, I've implemented a new system to track taboo acts, which can now influence gameplay through penalties or shifts in divine relations. These updates are now live and should provide a more cohesive and immersive experience for players engaging with faith and morality.",
+            "sections": [
+                {
+                    "title": "Religion System Refactor",
+                    "body": "The religion system has been completely rebuilt to use a shared registry across all regions of a shard group. Previously, faiths were isolated to individual regions, limiting their impact and visibility. Now, players can found and spread faiths that are known and recognized throughout the shard, enabling new strategies for diplomacy, influence, and cooperation. This change was made possible through pull request [Civ13/Civ13#8313](https://github.com/Civ13/Civ13/pull/8313)."
+                },
+                {
+                    "title": "Faith Registry Shared Across Regions",
+                    "body": "A new `faith_registry.dm` file was introduced to centralize all faith data, ensuring consistency and ease of management across regions. This file stores all faiths in a single location, making it easier to track, modify, and expand the faith system. Players who create or join faiths will now see these changes reflected across all regions of their shard, adding depth to inter-regional interactions. This update is part of the broader religion system overhaul and was also merged as part of [Civ13/Civ13#8313](https://github.com/Civ13/Civ13/pull/8313)."
+                },
+                {
+                    "title": "Magic Strength Based on Land Era",
+                    "body": "Magic strength now varies depending on the era of the land, with low-era lands (like the Stone Age) having stronger magic and high-era lands (like the Digital Age) having weaker magic. This change adds a new layer of strategy for players who use magic, as they must consider the era of the land when planning their magical tactics. This mechanic was introduced through pull request [Civ13/Civ13#8312](https://github.com/Civ13/Civ13/pull/8312)."
+                },
+                {
+                    "title": "Taboo Act System Implemented",
+                    "body": "A new system for tracking taboo acts has been introduced, including actions like eating human meat, desecrating graves, and renouncing a god. These acts are now recorded and can affect gameplay, such as triggering penalties or altering relationships with deities. While this system is not visible in the changelog or wiki, players who engage in these actions will notice the effects in-game. This change was implemented through pull request [Civ13/Civ13#8314](https://github.com/Civ13/Civ13/pull/8314)."
+                },
+                {
+                    "title": "Sumerian Clay Doorway Lighting Fix",
+                    "body": "A bug where newly built Sumerian clay doorways continued to block light has been fixed. The system now recalculates light and line-of-sight (LOS) after a doorway is completed, ensuring that nearby lights function correctly. This change benefits players who build Sumerian clay structures and developers working on lighting and visibility systems. This fix was merged as part of [Civ13/Civ13#8257](https://github.com/Civ13/Civ13/pull/8257)."
+                },
+                {
+                    "title": "Optimization in Line-of-Sight Geometry",
+                    "body": "A performance optimization was made to the line-of-sight (LOS) geometry system, removing a redundant tree-bounds check. This change improves efficiency without affecting functionality, benefiting all players and developers who rely on accurate and fast LOS calculations. This optimization was merged as part of [Civ13/Civ13#8260](https://github.com/Civ13/Civ13/pull/8260)."
+                }
+            ],
+            "signoff": "Valithor",
+            "published_at": "2026-12-01T23:01:59+00:00"
+        },
+        {
             "key": "2026-11-30",
             "date": "2026-11-30",
             "headline": "Smart Home Expansion and Underwater Power Grids",
