@@ -1,6 +1,40 @@
 {
     "editions": [
         {
+            "key": "2026-12-02",
+            "date": "2026-12-02",
+            "headline": "Handheld Flares Fixed, Body Status Expanded",
+            "intro": "I’ve made several improvements to gameplay mechanics and user interfaces, addressing issues that affected fuel efficiency, character management, and cargo handling. The most significant change is the fix for handheld flares now using a single fuel timer, which prevents unnecessary resource drain. Additionally, the Body Status interface now includes \"Pee\" and \"Poop\" buttons, offering more direct control over hygiene management. These updates are now live and should provide a more intuitive and efficient experience for players.",
+            "sections": [
+                {
+                    "title": "Game Mechanics Improvements",
+                    "body": "The handheld flare now operates on a single fuel timer, resolving an issue where lighting a flare would start a second fuel drain alongside the generic torch timer. This ensures that flares are used more efficiently, especially in scenarios where fuel conservation is critical. Players who rely on flares for signaling, exploration, or combat will notice this change immediately.  \n\nThis fix was made possible through pull request [Civ13/Civ13#8501](https://github.com/Civ13/Civ13/pull/8501)."
+                },
+                {
+                    "title": "UI and Status Enhancements",
+                    "body": "The Body Status interface has been expanded to include \"Pee\" and \"Poop\" buttons next to the bladder and bowel meters, respectively. These buttons trigger the existing player verbs for those actions, making it easier to manage character health and hygiene. This update is particularly useful for players who want to maintain a more realistic and immersive experience through detailed character management.  \n\nThis change was implemented via pull request [Civ13/Civ13#8522](https://github.com/Civ13/Civ13/pull/8522)."
+                },
+                {
+                    "title": "Bug Fixes and Stability",
+                    "body": "A bug affecting small-boat cargo has been resolved, ensuring that crates remain with the first crew to finish securing them. Previously, cargo could be moved away from the first crew, causing it to be registered on both boats. This change improves the reliability of cargo handling in multiplayer and cooperative scenarios, reducing potential conflicts and ensuring smoother gameplay.  \n\nThis fix was merged as part of pull request [Civ13/Civ13#8507](https://github.com/Civ13/Civ13/pull/8507)."
+                },
+                {
+                    "title": "Testing and Verification Improvements",
+                    "body": "Several pull requests were verified and merged, including improvements to the testing framework and verification of specific game mechanics like the Cartographer’s Room reopening and the use of modern pickers for design sheets. These updates enhance the reliability and coverage of the testing process, ensuring that new features and fixes are thoroughly validated before release.  \n\nThese changes were implemented through pull requests [Civ13/Civ13#8556](https://github.com/Civ13/Civ13/pull/8556) and [Civ13/Civ13#8557](https://github.com/Civ13/Civ13/pull/8557)."
+                },
+                {
+                    "title": "Feature Enhancements",
+                    "body": "The game now uses modern pickers for practice lessons, workshop exercises, and design sheets, improving the user experience for these features. The classic compatibility fallback is still available for those who prefer it. This change enhances usability and streamlines interaction with these tools, making them more intuitive and efficient for players.  \n\nThis update was introduced through pull request [Civ13/Civ13#8557](https://github.com/Civ13/Civ13/pull/8557)."
+                },
+                {
+                    "title": "Server and Hosting Improvements",
+                    "body": "The game now retries a busy shallow boundary in the Atlas checkout, improving the reliability of hosted builds. This change handles specific Git-related failures during the build process, ensuring smoother and more stable deployment for developers and hosting teams using Civ13’s hosted builds or Atlas integration.  \n\nThis improvement was implemented through pull request [Civ13/Civ13#8558](https://github.com/Civ13/Civ13/pull/8558)."
+                }
+            ],
+            "signoff": "Valithor",
+            "published_at": "2026-12-02T23:06:08+00:00"
+        },
+        {
             "key": "2026-12-01",
             "date": "2026-12-01",
             "headline": "Religion System Overhaul and Taboo Act Tracking",
