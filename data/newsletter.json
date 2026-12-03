@@ -1,6 +1,36 @@
 {
     "editions": [
         {
+            "key": "2026-12-03",
+            "date": "2026-12-03",
+            "headline": "Rifle Weapon Lights Fixed, Crossings Improved",
+            "intro": "I’ve made several updates to gameplay mechanics and UI systems, focusing on realism and control. The most significant change is the fix for rifle weapon lights, which now turn off when removed, improving visual clarity and immersion. I’ve also refined vehicle crossing logic to prevent unintended disruptions, giving players better control over transport and reducing confusion. These updates are now live and should make the game feel more natural and intuitive.",
+            "sections": [
+                {
+                    "title": "Game Mechanics & Bug Fixes",
+                    "body": "The rifle weapon light issue has been resolved, ensuring that lights no longer remain active after being removed. This change improves realism and reduces visual clutter, especially in scenarios where players need to manage multiple tools or weapons. Players who frequently use rifles or engage in stealth-based gameplay will notice this improvement immediately.  \n\nVehicle crossing logic has been improved to preserve vehicles through refused crossings and fix road-edge approaches. This change ensures that players can navigate complex road systems without unexpected disruptions, making travel and logistics more reliable.  \n\nPets no longer chase dead mice, which makes the game feel more natural and reduces unnecessary interactions. Snare catches now show when their roll is due, helping players track trap effectiveness and timing more accurately.  \n\n- Fixed rifle weapon lights  \n- Improved rail and road crossing logic  \n- Stopped pets from chasing dead mice  \n- Fixed snare catches to show roll timing"
+                },
+                {
+                    "title": "UI & Crafting System Enhancements",
+                    "body": "Early-game crafting items now have clearer links and acquisition steps in the Atlas, making it easier for players to progress without confusion. This change improves the overall usability of the crafting system, especially for new players or those managing complex build paths.  \n\nPlayers can now click on storage pits in the Crafting system or Atlas to view their built pit’s page, improving navigation and clarity. This feature helps streamline the crafting process and reduces the need to manually search for related items.  \n\nModular walls and closed doors now cast shadows based on the sun’s position, adding visual depth and realism to the environment. This change enhances immersion and makes the world feel more dynamic, especially during different times of day."
+                },
+                {
+                    "title": "Server & Hosting Improvements",
+                    "body": "Admins can now wake sleeping regions, giving them more control over server management. This change is particularly useful for hosts who need to quickly bring regions back online without losing player data or progress.  \n\nThe Civ13 Launcher 1.5.58 was released, including fixes for launcher behavior and compatibility with recent updates. This ensures a more stable and reliable experience for players and hosts alike.  \n\nA probe for workshop spares was registered, ensuring it works correctly in hosted environments. This change helps maintain consistency across different server setups and improves the reliability of workshop systems."
+                },
+                {
+                    "title": "Data & Memory Management",
+                    "body": "Ada’s home location, visible campfires, and firewood reserves are now remembered across sessions, improving her behavior and making the world feel more persistent. This change enhances the sense of continuity in long-running or persistent worlds.  \n\nRegions with recently active sleepers are now kept in memory, reducing lag and preserving player data. This ensures that players can return to their saved worlds without losing important information or experiencing performance issues."
+                },
+                {
+                    "title": "Visual & Environmental Details",
+                    "body": "Wild bamboo is now drawn as clumps of tall canes, improving visual clarity and aesthetics. This change makes the environment feel more natural and enhances the visual diversity of the world.  \n\nGround occlusion is preserved when looking up, enhancing the visual depth of the environment. This change improves the sense of space and realism, especially in dense or complex terrain.  \n\nRocks and bushes now cast sun shadows based on their shape, adding more realism to the world. This change enhances the visual fidelity of the game world, making it more immersive for players."
+                }
+            ],
+            "signoff": "Valithor",
+            "published_at": "2026-12-03T23:03:58+00:00"
+        },
+        {
             "key": "2026-12-02",
             "date": "2026-12-02",
             "headline": "Handheld Flares Fixed, Body Status Expanded",
