@@ -1,6 +1,36 @@
 {
     "editions": [
         {
+            "key": "2026-12-04",
+            "date": "2026-12-04",
+            "headline": "Workshop Orders Survive Saves, Railing Salvage Prevented Loss",
+            "intro": "I’ve made several key improvements to Civ13’s workshop and construction systems, ensuring that players can maintain progress across saves and region restarts. The most significant change is that workshop orders now persist through world saves and region resets, meaning unfinished tasks are not lost. Additionally, railings can now be safely dismantled during world saves without being deleted, preserving salvaged materials. These updates are now live and should make long-term planning and resource management more reliable.",
+            "sections": [
+                {
+                    "title": "Workshop and Save System Improvements",
+                    "body": "Players can now keep their workshop orders active across world saves and region restarts. Workshops pause during saves, and their progress is preserved until the player resumes. This ensures that unfinished tasks are not lost and can be reclaimed after a restart. Players who use workshops, especially those who save frequently or restart regions, will notice this improvement immediately.  \n\nThe system also ensures that workshop orders are not erased when a region is restarted, allowing for seamless continuation of long-term projects. This change was implemented through a series of merges that improved the save and reload logic for workshop tasks.  \n\n- Fixed workshop orders being lost on save  \n- Preserved progress across region restarts  \n- Paused workshop activity during saves"
+                },
+                {
+                    "title": "Railing and Salvage Mechanics",
+                    "body": "When a world save is in progress, players can now safely dismantle built railings without them being deleted or lost. The system now checks for persistence before allowing the dismantle, ensuring salvaged materials are retained. Builders and players who use railings and salvage systems will notice this change, as it prevents accidental loss of materials during world saves.  \n\nThis update improves the stability of construction and salvage workflows, making it easier to manage resources without fear of unintended data loss. The change was implemented by refining the save logic to account for persistent structures like railings."
+                },
+                {
+                    "title": "Electric Bilge Pump Integration",
+                    "body": "Electric bilge pumps can now be connected to onboard power sources, such as cable grids. This allows for more efficient and flexible power management on ships and modular structures. Pumps can be monitored for their current status and power source. Builders and players using electric bilge systems on ships or modular structures will find this new layer of functionality useful.  \n\nThis change enhances the depth of electric systems, making power management more intuitive and efficient. The integration was completed through a series of merges that expanded the capabilities of electric bilge pumps."
+                },
+                {
+                    "title": "Faction Work Orders and Funding",
+                    "body": "Faction leaders and treasury officers can now place funded work orders for logs, planks, and unworked flint. These orders are tied to physical coins in the strongbox and can be canceled, returning unused funds. Workers can select and complete these orders within a two-minute window. Faction members, builders, and players involved in faction-based economy and construction will benefit from this new system.  \n\nThis update introduces a new system for managing faction-based labor and resource allocation, enhancing the depth of economic interactions. The feature was implemented through merges that expanded the faction economy and work order systems."
+                },
+                {
+                    "title": "Fire Striker and World Reload Stability",
+                    "body": "A bug where a steel fire striker could retain active sparks after a world reload has been fixed. Sparks are now extinguished before the world reload completes, preventing unintended behavior. Players using fire strikers and other lighting tools will notice this change, as it ensures lighting tools behave predictably after world reloads.  \n\nThis fix improves the reliability of the game's interaction systems, ensuring that lighting tools function as expected after reloads. The change was made through a merge that adjusted the reload logic for fire strikers and similar tools."
+                }
+            ],
+            "signoff": "Valithor",
+            "published_at": "2026-12-04T23:09:38+00:00"
+        },
+        {
             "key": "2026-12-03",
             "date": "2026-12-03",
             "headline": "Rifle Weapon Lights Fixed, Crossings Improved",
