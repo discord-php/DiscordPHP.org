@@ -1,6 +1,36 @@
 {
     "editions": [
         {
+            "key": "2026-12-05",
+            "date": "2026-12-05",
+            "headline": "Vehicle Maintenance and Divine Systems Now Live",
+            "intro": "This edition covers major updates to Civ13 that enhance player immersion and expand creative possibilities. The most significant change is the full release of vehicle maintenance systems, allowing players to inspect and repair a wide range of vehicles. Alongside this, a new divine system enables staff members to play as gods, adding new depth to role-playing and community interactions. These updates are now available in Civ13 Launcher 1.5.60 and 1.5.61.",
+            "sections": [
+                {
+                    "title": "Vehicle Maintenance & Upkeep Improvements",
+                    "body": "Players can now inspect and perform maintenance on a variety of vehicles, including bicycles, motorcycles, carriages, rafts, and boats. New inspection windows and maintenance options allow players to oil chains, patch leaks, and replace worn parts, ensuring vehicles remain functional over time. The upkeep system updates automatically when parts are damaged or repaired, and it also refreshes when vehicles cross region borders. This change is particularly useful for players who rely on vehicles for transportation or exploration.  \n\nDevelopers may notice the new code structure in `vehicle_upkeep.dm`, which centralizes maintenance logic and improves modding potential. These features are now fully integrated into the game and available to all players."
+                },
+                {
+                    "title": "Divine System Enhancements for Staff-Played Gods",
+                    "body": "A major update allows staff members to play as gods, with new mechanics that let them send messages to followers, appear in a shared pantheon channel, and receive alerts when their names are spoken. The system also includes a divine log and status tracking for inactive gods, making it easier to manage and engage with divine entities. This change adds new depth to role-playing and enhances the spiritual experience for both staff and players who follow these gods.  \n\nThe divine system is now fully integrated into the game and available to staff players. Followers will receive messages and alerts, creating new opportunities for interaction and storytelling."
+                },
+                {
+                    "title": "Vehicle Cross-Region Functionality",
+                    "body": "Several improvements have been made to allow vehicles like tanks, armoured cars, and frame ships to cross region borders while carrying cargo. This includes maintaining vehicle state and cargo across regions, as well as fixing issues with vehicle overlays and maintenance during crossings. These changes make cross-region travel and cargo transport more reliable and efficient, especially for players managing large-scale operations.  \n\nThe system now supports seamless transitions between regions, ensuring that vehicles and their contents remain intact during crossings."
+                },
+                {
+                    "title": "Cooking Guide & Electric Cookers",
+                    "body": "The Cooking guide has been updated to include new recipes and the ability to craft electric stoves, griddles, and fryers from steel under the Electricity node. These items can now be used to cook new dishes like schnitzel, griddled crab, and chicken katsu, expanding the culinary options available to players. This change is especially beneficial for players who enjoy crafting and experimenting with new recipes.  \n\nThe updated guide is now re-pinned in the in-game Help system, making it easily accessible to players and developers."
+                },
+                {
+                    "title": "Documentation & Wiki Updates",
+                    "body": "The Cooking guide has been re-pinned in the in-game Help system, and the roadmap has been updated to reflect the new cooking features and electric cookers. These changes ensure that players and developers have access to the latest information and can track the evolution of the game's content. The updated documentation is now live and available to all users."
+                }
+            ],
+            "signoff": "",
+            "published_at": "2026-12-05T23:03:03+00:00"
+        },
+        {
             "key": "2026-12-04",
             "date": "2026-12-04",
             "headline": "Workshop Orders Survive Saves, Railing Salvage Prevented Loss",
