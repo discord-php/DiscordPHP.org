@@ -1,11 +1,11 @@
 {
-    "generated": "2026-12-05T23:03:46Z",
+    "generated": "2026-12-06T05:49:42Z",
     "projects": {
         "civ13": {
             "release": {
-                "version": "launcher-v1.5.61",
-                "time": "2026-12-05T20:27:31Z",
-                "url": "https://github.com/Civ13/Civ13/releases/tag/launcher-v1.5.61"
+                "version": "launcher-v1.5.62",
+                "time": "2026-12-06T03:57:40Z",
+                "url": "https://github.com/Civ13/Civ13/releases/tag/launcher-v1.5.62"
             },
             "compatibility": {
                 "available": false
@@ -13,8 +13,8 @@
         },
         "discordphp": {
             "release": {
-                "version": "v10.73.0",
-                "time": "2026-11-24T16:59:11+00:00",
+                "version": "v10.74.0",
+                "time": "2026-12-06T05:48:32+00:00",
                 "url": "https://packagist.org/packages/team-reflex/discord-php"
             },
             "compatibility": {

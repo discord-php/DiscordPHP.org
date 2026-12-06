@@ -1,7 +1,7 @@
 {
-    "generated": "2026-12-05T23:03:32Z",
-    "discordphp": "85a245cba91e22f25ac3b6b9501d8b61ceedf8fa",
-    "release": "v10.73.0",
+    "generated": "2026-12-06T05:49:26Z",
+    "discordphp": "86b2b2ad9fffd33f670000d16e05ac6abed92a9f",
+    "release": "v10.74.0",
     "spec": {
         "title": "Discord HTTP API (Preview)",
         "version": "10"
