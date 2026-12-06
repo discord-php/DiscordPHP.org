@@ -1,6 +1,40 @@
 {
     "editions": [
         {
+            "key": "2026-12-06",
+            "date": "2026-12-06",
+            "headline": "New Power Stations and Mechanical Systems Now Live",
+            "intro": "This edition brings a major expansion to Civ13’s industrial capabilities, introducing new power generation systems that give players more tools to build sustainable and efficient operations. The addition of turbo-alternators, steam turbines, and cooling towers opens up new ways to manage energy and water in complex industrial setups. These systems are now fully integrated into the game and should provide a more realistic and flexible approach to resource management.",
+            "sections": [
+                {
+                    "title": "Power Generation and Mechanical Systems",
+                    "body": "The latest updates to Civ13 include a range of new power generation features that enhance the realism and efficiency of industrial operations. Players can now use **turbo-alternators**, which are cable-grid generators capable of producing up to 200 kW of power, making them ideal for large-scale energy needs. The **steam turbine** provides mechanical drive for workshop machines, allowing for more efficient production processes. Meanwhile, the **cooling tower** functions as a condenser that helps manage water usage in steam systems, reducing waste and improving sustainability. These additions are particularly useful for players who rely on industrial expansion or want to optimize their resource management.  \n\nDevelopers and modders may notice the new code structures for these systems, which are designed to be modular and expandable. The changes are now fully implemented and available to all players, with no further action required."
+                },
+                {
+                    "title": "Crafting System Improvements",
+                    "body": "Several updates have been made to the crafting system, ensuring that recipe descriptions fit within the game’s Help context limits. A new check was added to the preflight process that ensures all recipes are formatted correctly and do not exceed character limits for in-game help text. This prevents recipes from being dropped due to formatting issues, making the crafting experience more reliable. Additionally, the **lamellar recipe notes** were shortened to improve readability and usability. These changes are now live and should make the crafting system more user-friendly for all players."
+                },
+                {
+                    "title": "Gateway and Server Management Updates",
+                    "body": "The **gateway** has been updated to include new features such as **cartographer’s rooms**, **character cards**, and **practice rooms**, which are now part of regular server updates and restarts. This ensures that the gateway stays up to date with the latest game changes, providing a more consistent and reliable server experience. Players who use the gateway for practice or character development will benefit from these improvements, as they now have access to a more stable and feature-rich environment."
+                },
+                {
+                    "title": "Wiki and Help System Integration",
+                    "body": "New sections have been added to the **Poisons guide**, including information on **growing poison plants**, **keeping snakes**, and **raising poison frogs**. These additions provide players with more detailed information on how to obtain and use venom in the game. The **Help system** was also updated to include new guides on **crafting** and **miscellaneous crafting**, making it easier for players to find and use the information they need. These updates are now fully integrated and available to all players."
+                },
+                {
+                    "title": "Venom and Snake Mechanics",
+                    "body": "A new feature allows players to **keep venomous snakes and poison frogs** for renewable venom production. Snakes can be caught using a **snake hook**, and once captured, they can be fed to produce venom. Similarly, poison frogs can be kept in a **terrarium** and bred to generate more venom. These changes add new depth to resource gathering and encourage players to experiment with animal-based crafting. The system is now fully implemented and should provide a more engaging and dynamic way to manage venom resources."
+                },
+                {
+                    "title": "Bug Fixes and System Stability",
+                    "body": "A number of bug fixes have been implemented to improve the stability and predictability of Civ13’s systems. These include improvements to the **aqueduct corner display**, which now correctly shows when a side channel is dry, and **water marker behavior**, which has been refined for better accuracy. Additionally, **mechanical drive torque calculations** have been adjusted to ensure drives stall when there is insufficient torque. These changes should make complex industrial setups more reliable and easier to manage."
+                }
+            ],
+            "signoff": "",
+            "published_at": "2026-12-06T23:01:45+00:00"
+        },
+        {
             "key": "2026-12-05",
             "date": "2026-12-05",
             "headline": "Vehicle Maintenance and Divine Systems Now Live",
