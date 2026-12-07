@@ -1,6 +1,36 @@
 {
     "editions": [
         {
+            "key": "2026-12-07",
+            "date": "2026-12-07",
+            "headline": "Pop-Out Vehicle Displays Now Available in Civ13",
+            "intro": "This edition brings a major usability update to Civ13, giving players greater control and clarity when operating vehicles. The introduction of **pop-out vehicle displays** for tanks, boats, airships, and submarines significantly improves the player experience by making vehicle controls more intuitive and accessible. These displays are now fully integrated into the game and can be accessed from the in-game Help menu or via HUD keys. This change is especially valuable for players who frequently use or manage complex vehicles, offering a clearer view of critical status information.",
+            "sections": [
+                {
+                    "title": "Pop-Out Vehicle Displays for Better Control",
+                    "body": "Players of Civ13 now have access to **pop-out vehicle displays** that provide essential information while operating tanks, boats, airships, and submarines. These displays are fully integrated into the game and can be opened from the in-game Help menu or via HUD keys. For tanks, the display shows DRIVE, HULL, GUN, and CREW by seat, giving players real-time feedback on their vehicle’s status. Boat helm displays include HELM, HULL, WATCH, and CHART, helping players navigate with greater precision. Submarines and the personal submers,ible now have **DIVE windows** that show depth, air bank, and trim status, making underwater operations more manageable. These changes improve the player experience by making vehicle controls more intuitive and accessible, especially for those who rely on detailed status information during gameplay.\n\nThe wiki documentation has also been updated to reflect these new features, and the Help menu has been re-pinned for easy access. This ensures that players can quickly find the information they need to make the most of the new displays."
+                },
+                {
+                    "title": "Material Handling Fixes for Crafting and Weaving",
+                    "body": "A series of changes have been implemented to improve how **materials like yarn, fibre, rugs, and mosaics** are handled during crafting. Previously, if a player tried to place a rug or mosaic and the inventory rejected the transfer, the item would be dropped. Now, the item remains in the player’s hand, and the player can retry without losing the design. This change ensures that players can work with materials more reliably, especially in crafting and weaving processes. Similarly, **spinning wheels, jennies, and cotton gins** now hold onto fibre if the transfer fails, preventing loss of materials. These updates make crafting more efficient and reduce the risk of unintended material loss."
+                },
+                {
+                    "title": "Water Clock and Hourglass Behavior Now More Accurate",
+                    "body": "The **water clock** now correctly refills only from **open containers**, ensuring that it functions as intended and prevents confusion during gameplay. The **hourglass** no longer appears active after being saved while running; instead, it remains in a runtime-only state, and players must manually turn it over to start the countdown again. These fixes prevent confusion and ensure that timekeeping mechanics behave as intended, especially after reloading a saved game. These changes improve the reliability of time-based mechanics and make the game feel more consistent and intuitive."
+                },
+                {
+                    "title": "Loom and Crafting Improvements for Better Material Management",
+                    "body": "The **hand loom** now requires a successful inventory transfer before completing a batch, preventing the loom from consuming yarn that the player cannot release. This ensures that players retain control over their materials and that the loom only produces cloth when the transfer is successful. These changes improve the reliability of the loom and reduce unintended material loss during crafting. This update is particularly beneficial for players who engage in weaving or other material-based crafting activities, as it enhances the overall efficiency and control they have over their resources."
+                },
+                {
+                    "title": "Wiki and Roadmap Updates for Clarity and Progress",
+                    "body": "The **wiki** has been updated with detailed guides on the new vehicle displays, including **tanks, boats, airships, and submarines**. These guides are now pinned in the in-game Help menu for easy access, ensuring that players can quickly find the information they need. The **roadmap** has also been updated to reflect the completion of the pop-out vehicle display feature, providing players and contributors with a clearer view of the project’s progress. These updates support both the player community and the development team in maintaining and expanding the game, making it easier to navigate and understand the latest features."
+                }
+            ],
+            "signoff": "",
+            "published_at": "2026-12-07T23:02:13+00:00"
+        },
+        {
             "key": "2026-12-06",
             "date": "2026-12-06",
             "headline": "New Power Stations and Mechanical Systems Now Live",
