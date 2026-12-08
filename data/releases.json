@@ -1,5 +1,5 @@
 {
-    "generated": "2026-12-07T23:02:59Z",
+    "generated": "2026-12-08T07:26:35Z",
     "projects": {
         "civ13": {
             "release": {
@@ -13,8 +13,8 @@
         },
         "discordphp": {
             "release": {
-                "version": "v10.75.0",
-                "time": "2026-12-07T20:48:49+00:00",
+                "version": "v10.76.0",
+                "time": "2026-12-08T07:25:13+00:00",
                 "url": "https://packagist.org/packages/team-reflex/discord-php"
             },
             "compatibility": {
