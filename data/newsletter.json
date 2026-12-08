@@ -1,6 +1,36 @@
 {
     "editions": [
         {
+            "key": "2026-12-08",
+            "date": "2026-12-08",
+            "headline": "Helicopter Overlay Fixed, Context Displays Follow Players",
+            "intro": "This edition focuses on improving player experience and enhancing the reliability of in-game systems. The most significant change is the resolution of a long-reported bug where the helicopter overlay would block interior interactions, now fully fixed. Additionally, the Context Display now follows players into orbital pods and spacecraft helms, making navigation and interaction more intuitive. These updates are part of ongoing efforts to refine Civ13’s mechanics and ensure they support a wide range of playstyles and scenarios.",
+            "sections": [
+                {
+                    "title": "Helicopter Overlay Bug Fixed",
+                    "body": "Players who frequently use helicopters will notice that the overlay no longer blocks interaction with the cabin. Previously, the overlay would remain stuck over the cabin, preventing clicks on interior elements like controls or storage compartments. This bug has now been resolved, allowing seamless access to the interior of helicopters. The fix was merged into the main branch and is not yet deployed, but it will be included in the next update. This change is particularly beneficial for players who rely on helicopters for transport or exploration, as it improves usability and immersion."
+                },
+                {
+                    "title": "Context Displays Now Follow Players in Spacecraft",
+                    "body": "The Context Display system has been enhanced to follow players into orbital pods and spacecraft helms, providing a \"DOCK\" page with docking information. This update is part of a larger effort to make the Context Display more context-aware and useful in complex scenarios. Players using spacecraft or pods will now have more intuitive access to relevant information, improving their ability to navigate and interact with these vehicles. The feature was merged and is not yet deployed, but it will be included in the next update. This change is especially valuable for players engaged in space exploration or long-distance travel."
+                },
+                {
+                    "title": "Wall Art Stays on Floor, Mason’s Saw Places Bricks Correctly",
+                    "body": "When a wall frame is removed from a loft, the original artwork now stays on the floor instead of being dropped below. Similarly, a mason’s saw now places its bricks on the same floor it is on, rather than stacking them on the floor below. These changes improve the realism and usability of these mechanics, especially in multi-level buildings. Both fixes were merged into the main branch and are not yet deployed, but they will be included in the next update. These updates are particularly useful for players who enjoy building and decorating their environments, as they enhance the visual and functional aspects of construction."
+                },
+                {
+                    "title": "Help Guides Now Re-Pinned for Easier Access",
+                    "body": "The in-game Help system has been updated to re-pin the \"Guide to Cooking\" and \"Starter Guide\" for easier access. This ensures players can quickly find these guides when needed, especially after recent updates to food-related mechanics. The change was merged and is now live, making it easier for players to navigate the game’s content and find the information they need. This update is particularly beneficial for new players or those who frequently engage in cooking or crafting activities."
+                },
+                {
+                    "title": "Probe Linting and Error Handling Enhanced",
+                    "body": "The probe testing system has been improved with tighter linting rules to catch potential errors more effectively. This includes better handling of indentation, error logging, and exception catching. These changes improve the reliability of the probe system and help prevent runtime errors. The update was merged and is not yet deployed, but it will be included in the next update. This change is particularly useful for developers and modders who rely on the probe system for testing and debugging."
+                }
+            ],
+            "signoff": "",
+            "published_at": "2026-12-08T23:12:26+00:00"
+        },
+        {
             "key": "2026-12-07",
             "date": "2026-12-07",
             "headline": "Pop-Out Vehicle Displays Now Available in Civ13",
