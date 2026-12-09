@@ -1,6 +1,32 @@
 {
     "editions": [
         {
+            "key": "2026-12-09",
+            "date": "2026-12-09",
+            "headline": "Storey Migration Improvements and New Underground Features Now Live",
+            "intro": "This edition focuses on refining Civ13’s underground mechanics, bringing new tools for managing storeys, improving migration processes, and adding realistic features for underground structures. The most significant change is the enhancement of storey migration, which now safely handles loose items and supports regions that were stopped through the launcher. These updates ensure that players can move between levels without losing inventory, making long-term planning and construction more reliable. Alongside this, new underground features like ground heat and natural caverns have been added, expanding the possibilities for building and exploring below the surface.",
+            "sections": [
+                {
+                    "title": "Storey Migration and Level Drop Improvements",
+                    "body": "The storey migration process has been significantly improved, ensuring that loose items on upper levels are brought down during migration. This change prevents players from losing inventory when moving between storeys, especially during region restarts or launcher stops. Server hosts and developers will notice that migration is now more robust and less error-prone, making it easier to manage complex structures. These updates are now live and should be visible to all players who frequently use storeys or build multi-level buildings.\n\n- Fixed loose items being lost during storey migration  \n- Improved migration support for stopped regions  \n- Enhanced inventory management during level transitions"
+                },
+                {
+                    "title": "Ground Heat and Natural Caverns",
+                    "body": "New features for ground heat, including earth tubes and ground-source heat pumps, have been added to Civ13. These systems allow players to regulate building temperatures using natural resources, with earth tubes requiring the Irrigation node and heat pumps needing the Automation node. Natural caverns are also now part of the game, featuring pools and deep lava, and they are available by default when `map.rock_caverns` is enabled. Players who build underground structures will find these additions useful for both aesthetics and gameplay, offering new ways to manage heat and create immersive environments."
+                },
+                {
+                    "title": "Animal Behavior in Storeys",
+                    "body": "Animals can now walk storeys, using stairs but not ladders or hatches. Cave bats and cave bears have been added to natural caverns, and they only spawn when someone is present. This change affects players who build underground structures or explore caverns, as they may now encounter these animals. The behavior is implemented in the `simple_animal` mob type and is now part of the game’s core mechanics. These additions add new layers of realism and interaction for players exploring the underground world."
+                },
+                {
+                    "title": "Help Re-Pinning and Wiki Updates",
+                    "body": "The in-game Help menu has been re-pinned to include guides on construction, wild animals, and storey migration. These guides now cover topics like cave animals, ground heat, and natural caverns, making them more comprehensive and accessible. Players and developers who rely on the Help menu will find these updates helpful, especially for those building or exploring underground areas. The wiki guides are now more detailed and easier to navigate, improving the overall player experience.\n\n—  \nCiv13 and DiscordPHP are evolving to better serve our community. Stay tuned for more updates."
+                }
+            ],
+            "signoff": "",
+            "published_at": "2026-12-09T23:01:38+00:00"
+        },
+        {
             "key": "2026-12-08",
             "date": "2026-12-08",
             "headline": "Helicopter Overlay Fixed, Context Displays Follow Players",
