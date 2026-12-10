@@ -1,6 +1,32 @@
 {
     "editions": [
         {
+            "key": "2026-12-10",
+            "date": "2026-12-10",
+            "headline": "Fabricator Power Release and Stability Fixes Now Live",
+            "intro": "This edition brings important updates to Civ13, focusing on improving game stability and refining core mechanics to enhance the player experience. The most significant change is the new behavior of the fabricator, which now releases grid power when its output is full. This adjustment ensures that players can manage their production lines more efficiently, preventing bottlenecks and allowing other machines to use the excess energy. These updates are now live and should be visible to all players who rely on complex industrial setups.",
+            "sections": [
+                {
+                    "title": "Fabricator Power Release and Efficiency Improvements",
+                    "body": "The fabricator now releases grid power when its output is full, allowing other machines to use the excess energy and resuming production once space is available. This change improves efficiency for players managing complex production setups, ensuring that energy is not wasted and that machines continue to operate smoothly. Server hosts and developers will notice that this update supports more dynamic and scalable industrial configurations, making it easier to manage large-scale operations.  \n\nThis change was tested extensively and is now fully integrated into the game. No further action is required from players, as the update is already live and should be visible in all current and future builds."
+                },
+                {
+                    "title": "Bug Fixes for Empty Paper Bundles and Folding Maps",
+                    "body": "Several critical bugs were resolved to improve the stability of the game. For example, empty paper bundles no longer cause errors when opened, and folding maps now display their full markers even when placed near the edges of the map. These changes help players avoid crashes and ensure that map interactions work as intended. The fixes were verified using internal testing and are now part of the latest version.  \n\nThese bug fixes are especially useful for players who frequently use maps and paper bundles for planning and navigation. The improvements ensure that the game remains stable and that all map-related interactions function as expected."
+                },
+                {
+                    "title": "Launcher Stability Improvements",
+                    "body": "Improvements were made to the Launcher and internal tools to handle malformed host profiles and ensure smoother startup. These changes prevent the Launcher from crashing due to invalid configuration data and improve the reliability of local hosting. Server hosts and developers will notice that the Launcher is now more robust and less prone to errors when loading or managing host profiles.  \n\nThe changes ensure that users can manage their hosting configurations without interruptions, making it easier to set up and maintain servers. These updates are now fully implemented and available to all users."
+                },
+                {
+                    "title": "GPS Waypoint System and Map Marker Enhancements",
+                    "body": "Several interface-related changes were made to improve usability. For example, the GPS waypoint system now saves confirmed positions and distinguishes between storeys, making it easier for players to navigate large maps. These updates help players interact with the game world more effectively, especially when managing multi-level structures or long-distance travel.  \n\nThese changes were tested and are now live, offering a more intuitive way to navigate and mark locations in the game world. Players who frequently use GPS or waypoint markers will find these improvements particularly beneficial."
+                }
+            ],
+            "signoff": "",
+            "published_at": "2026-12-10T23:10:49+00:00"
+        },
+        {
             "key": "2026-12-09",
             "date": "2026-12-09",
             "headline": "Storey Migration Improvements and New Underground Features Now Live",
