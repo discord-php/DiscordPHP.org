@@ -1,6 +1,36 @@
 {
     "editions": [
         {
+            "key": "2026-12-11",
+            "date": "2026-12-11",
+            "headline": "Storey-Level Fixes and Underground Migration Now Live",
+            "intro": "This edition brings important updates to Civ13, focusing on refining storey mechanics and improving the migration of underground structures. The most significant change is the stabilization of item placement and behavior across storeys, ensuring that tools, equipment, and systems like fireplaces and broadcast antennas remain on the intended floor. These updates enhance the reliability of multi-level construction and improve the overall player experience. Server hosts and developers will also benefit from new tools and test procedures that support these changes, ensuring long-term stability.",
+            "sections": [
+                {
+                    "title": "Storey-Level Fixes and Improvements",
+                    "body": "A series of changes have been implemented to ensure that items, tools, and systems remain on the correct storey. For example, fireplaces, toolsmith anvils, and broadcast antennas now stay on the intended floor, preventing them from appearing on the wrong level when moved or used. This change also affects how warmth and clothing dry through chimneys and stairs, making these interactions more consistent. Players will notice that their equipment no longer appears in unexpected locations, improving the clarity and efficiency of multi-level construction.  \n\nDevelopers and server hosts will need to run specific test scripts to verify these fixes, as some changes require recompiling the game or running host commands. These updates are now fully integrated into the game and should be visible to all players who rely on complex storey structures."
+                },
+                {
+                    "title": "Underground Storey Migration and Retirement",
+                    "body": "The project is moving existing caves and Gaia’s sea layer onto storey levels, which means that old cave levels will be retired once the migration is complete. Server admins will need to run specific host commands to remove the old levels and transition to the new storey structure. This migration process includes updating the game’s world data and ensuring that the new store, structure works correctly. Players using the new storey structure will benefit from more stable and intuitive behavior in underground construction and exploration."
+                },
+                {
+                    "title": "Testing and Verification of Storey Mechanics",
+                    "body": "Several pull requests were verified to ensure that storey mechanics work as intended. For example, tests confirmed that hydraulic monitors now require ground-level access, and that cable recovery stays on the correct floor. These tests were run using the latest version of BYOND and included both compile checks and runtime simulations. Developers and testers will use these results to ensure that future changes don’t break existing storey behavior. The testing process is now complete and fully integrated into the development pipeline."
+                },
+                {
+                    "title": "Automation and Research Unlock Changes",
+                    "body": "On the Persistence server, the unlock for television equipment was updated to use the Automation research instead of a separate cutoff date. This means that players who have completed the Automation research can now use television devices even if their region’s epoch is later than the original cutoff. This change doesn’t affect other equipment like phones or data terminals, and it was tested to ensure that it works with existing crafting and installation rules. Players on Persistence will notice that television devices are now available earlier, enhancing their ability to interact with the game world."
+                },
+                {
+                    "title": "New Test Cases for Deep Shafts and Mine Trips",
+                    "body": "A new test case was added to simulate a deep shaft dug from a gallery at storey -25. This test ensures that miners can travel between different storey levels and return to the correct location. It also checks that the correct amount of resources is retained when miners move between worlds. This is a developer-focused change and helps ensure that future storey-related features work as expected. The test case is now part of the official test suite and will be used to validate future storey-related updates."
+                }
+            ],
+            "signoff": "",
+            "published_at": "2026-12-12T00:25:48+00:00"
+        },
+        {
             "key": "2026-12-10",
             "date": "2026-12-10",
             "headline": "Fabricator Power Release and Stability Fixes Now Live",
