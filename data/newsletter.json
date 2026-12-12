@@ -1,6 +1,32 @@
 {
     "editions": [
         {
+            "key": "2026-12-12",
+            "date": "2026-12-12",
+            "headline": "Cave Move and Save Stability Now Live",
+            "intro": "This edition brings important updates to Civ13, focusing on improving the reliability of cave move operations and ensuring that players no longer lose critical resources or structures during the process. The most significant change is the stabilization of the cave move and reload system, which now safely carries all piles of resources and fixed structures—like anvils and kilns—through the transition. This ensures that players can move between cave levels without losing inventory or progress, making long-term planning and construction more reliable. Server hosts and developers will also benefit from these changes, as they support more stable and predictable underground operations.",
+            "sections": [
+                {
+                    "title": "Cave Move and Save Stability",
+                    "body": "A major update has been implemented to ensure that all piles of resources and fixed structures are preserved during the cave move and reload process. Previously, the cave move would lose about 255 piles of ore and stone, and leave behind fixed structures on old cave levels, which caused issues with the underground level drop. Now, piles and fixed things are carried through the move and reload, and structures are moved to the nearest available cell. This change benefits players who use the cave move feature, as they no longer lose resources or structures during the process. The update is now fully integrated into the game and should be visible to all players who rely on cave move for their builds."
+                },
+                {
+                    "title": "Resource Extraction Testing",
+                    "body": "A test was added to ensure that random uranium and other ores behave correctly when spawned. Previously, a test failed because the random roll happened after the amount was set, but now both scenarios are checked separately. This change is test-only and does not affect the game code itself. It helps maintain the accuracy of resource extraction tests and ensures that the game behaves as expected. The update is now fully integrated into the game and should be visible to all players who rely on the resource generation system."
+                },
+                {
+                    "title": "Thread Edit Permissions",
+                    "body": "A new feature has been added to check thread edit permissions based on updated Discord documentation. Previously, the library didn’t fully account for the required permissions when editing threads, especially for locked threads. Now, the `Thread::checkEditPermissions()` method ensures that the bot has the correct permissions (like `SEND_MESSAGES_IN_THREADS` and `MANAGE_THREADS` for locked threads) before allowing edits. This change affects developers using the library to interact with Discord threads, as they now need to handle these permission checks. The update is now fully integrated into the library and should be visible to all developers who use it."
+                },
+                {
+                    "title": "OpenAPI Spec Update",
+                    "body": "The library now includes the latest Discord OpenAPI spec from December 11, which was previously causing daily checks to fail. This update ensures that the library stays in sync with Discord’s API changes, and the `composer openapi` command now exits successfully. This change is important for developers who rely on the library to stay up-to-date with Discord’s API. The update is now fully integrated into the library and should be visible to all developers who use it."
+                }
+            ],
+            "signoff": "",
+            "published_at": "2026-12-12T23:24:04+00:00"
+        },
+        {
             "key": "2026-12-11",
             "date": "2026-12-11",
             "headline": "Storey-Level Fixes and Underground Migration Now Live",
