@@ -1,6 +1,36 @@
 {
     "editions": [
         {
+            "key": "2026-12-13",
+            "date": "2026-12-13",
+            "headline": "NanoUI Efficiency Boost and New Light Fixtures Now Live",
+            "intro": "This edition focuses on improving the performance and usability of Civ13, with two major updates that directly affect how players interact with the game. The first is a significant efficiency improvement to the NanoUI system, which now avoids sending redundant refresh data to the client. This change reduces unnecessary data transfer and improves performance, especially for older clients. The second is the addition of new 19th-century light fixtures, including kerosene and gas lamps, which add historical variety to industrial and residential lighting. These updates are now live and should be visible to all players and developers who use the NanoUI interface or build complex lighting setups.",
+            "sections": [
+                {
+                    "title": "Improved UI Efficiency with NanoUI",
+                    "body": "The NanoUI system has been optimized to avoid sending redundant refresh data to the client. Instead of pushing full JSON updates every time, it now checks for changes using an MD5 hash of the last update. This reduces unnecessary data transfer and improves performance, especially for older clients. Players using the NanoUI interface will notice faster and smoother interactions, especially in large or complex builds. This change is now fully integrated into the game and should be visible to all users who rely on the NanoUI for their gameplay experience."
+                },
+                {
+                    "title": "New Light Fixtures Added to the Game",
+                    "body": "A new set of 19th-century light fixtures has been added to the game, including kerosene and gas lamps. These fixtures are available through the Factories research tree and require specific materials and fuel sources to operate. Players can now build and use these historical lighting options in their cities, adding more variety to industrial and residential lighting. This addition is now fully integrated into the game and should be visible to all players who build or manage complex lighting setups."
+                },
+                {
+                    "title": "Updated Fire Escape Mechanics",
+                    "body": "The drop ladder mechanic for fire escapes has been refined. Players can now click on the landing tile to deploy or retract the ladder, making it easier to access and use. The landing tile now has an examine message explaining how to use the ladder, and the HUD Down button continues to function as before. This change improves usability for players managing multi-storey buildings. This update is now fully integrated into the game and should be visible to all players who use fire escapes in their construction."
+                },
+                {
+                    "title": "Enhanced Text Review Process",
+                    "body": "A new feature has been added to the text review process that lists all new or modified player-facing strings. This helps authors and reviewers catch any issues in the text before it goes live, ensuring clarity and consistency in the game's UI and help content. Contributors and writers will benefit from this more thorough review process. This change is now fully integrated into the game and should be visible to all contributors and writers involved in the game's localization and content creation."
+                },
+                {
+                    "title": "Power Grid Enhancements",
+                    "body": "Phase 6 of the power grid development has been completed, introducing new power electronics components like solid-state rectifiers, inverters, and HVDC converter stations. These allow for more advanced grid management, including the ability to connect AC grids that are not in sync. Players with access to the relevant research will be able to build and manage these high-voltage systems, enabling more complex energy networks. This change is now fully integrated into the game and should be visible to all players who manage or build complex power systems."
+                }
+            ],
+            "signoff": "",
+            "published_at": "2026-12-13T23:03:52+00:00"
+        },
+        {
             "key": "2026-12-12",
             "date": "2026-12-12",
             "headline": "Cave Move and Save Stability Now Live",
