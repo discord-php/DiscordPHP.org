@@ -1,6 +1,32 @@
 {
     "editions": [
         {
+            "key": "2026-12-14",
+            "date": "2026-12-14",
+            "headline": "Chemistry and Explosives Now Live in Civ13",
+            "intro": "This edition brings a major new feature to Civ13: the full implementation of chemistry and explosives systems. Players can now craft and use a variety of explosive items, including charges, blasting caps, and time fuses, which open up new possibilities for construction, destruction, and resource extraction. These changes are now live and available to all players, especially those who enjoy building complex industrial setups or experimenting with chemical reactions.",
+            "sections": [
+                {
+                    "title": "Chemistry and Explosives Features",
+                    "body": "The chemistry and explosives system has been fully implemented, allowing players to craft and use a range of explosive items. New items such as large charges, remote initiators, and blasting machines are now available, providing greater flexibility in both construction and combat. Players who use persistent worlds will need a Discord-verified account to access these features, ensuring that only verified users can create and use advanced explosives. This change adds a new layer of strategy and complexity to the game, especially for those who rely on explosives for large-scale projects.\n\nThe system also includes shock-sensitive fillers and damp charges, which behave differently when thrown or soaked in water. These variations add depth to gameplay, encouraging experimentation and careful planning. Players who use explosives in their builds or during exploration will notice how these items interact with the environment in new and unexpected ways.\n\nThese changes are now fully merged and ready for use. However, the roadmap for chemistry and explosives remains in progress, with additional testing and art assets still needed before the full scope of these updates is complete."
+                },
+                {
+                    "title": "Storey System Improvements",
+                    "body": "Several improvements have been made to the storey system, ensuring that items, beds, and build checks now function correctly across vertical levels in the game. Beds now work properly on storeys, allowing players to sleep in multi-storey structures without issues. Items and decals now stay on the correct storey when placed, preventing them from appearing on the wrong level. These changes improve the player experience for those who build or live in multi-storey buildings, making the process of constructing and managing vertical structures more intuitive and reliable.\n\nThese updates are now fully merged and should be visible in the latest version of the game. While the storey system is now more stable, ongoing work is still being done to refine interactions and ensure that all features function as intended."
+                },
+                {
+                    "title": "Wiki Guide Updates and Re-pinning",
+                    "body": "The \"Guide to Chemistry\" and \"Guide to Explosives\" have been updated and re-pinned in the in-game Help section. These guides now include new sections on temperature, stirring, saltp, and explosives like nitroglycerin and blasting machines. Players who use the in-game Help system will see these updated guides, which provide detailed information on the new features and how to use them effectively.\n\nThese updates are now fully merged and live. However, the roadmap for chemistry and explosives remains in progress, with additional testing and art assets still needed before the full scope of these updates is complete."
+                },
+                {
+                    "title": "Website Roadmap Updates",
+                    "body": "The Civ13 website has received updates to its roadmap, including a new milestone for chemistry mixing, bombs, and explosives. This information is now merged and visible on the site, helping players and contributors understand the project's direction. The updated roadmap provides a clearer picture of the future of the game, especially for those interested in the development of chemistry and explosives features.\n\nThese changes are now fully merged and should be visible to all players and contributors who visit the Civ13 website. The roadmap remains in progress, with additional updates and milestones planned for future releases."
+                }
+            ],
+            "signoff": "The chemistry and explosives updates are now live, and the storey system has been improved to provide a better player experience.",
+            "published_at": "2026-12-14T23:01:50+00:00"
+        },
+        {
             "key": "2026-12-13",
             "date": "2026-12-13",
             "headline": "NanoUI Efficiency Boost and New Light Fixtures Now Live",
