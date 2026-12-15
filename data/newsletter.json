@@ -1,6 +1,48 @@
 {
     "editions": [
         {
+            "key": "2026-12-15",
+            "date": "2026-12-15",
+            "headline": "Storey Visibility and Interaction Improvements in Civ13",
+            "intro": "This edition brings a focused set of updates to Civ13, centered on improving how players interact with storeys and the game world. The most significant change is the refinement of storey visibility, ensuring players can only see and click on the storey they are currently on. This simplifies navigation and reduces confusion, especially for those managing complex builds. Additionally, new features like \"observer storey steps\" and improved murder hole functionality add depth to gameplay, particularly for castle and fortress builders. These changes are now live and should be visible to all players who rely on storey-based interactions.",
+            "sections": [
+                {
+                    "title": "Civ13: Storey Visibility and Interaction Improvements",
+                    "body": "Players of Civ13 will notice that storey visibility has been refined. You can now only see and click on the storey you are currently on, which streamlines navigation and prevents accidental interactions with other levels. This change is especially helpful for those managing multi-level structures or working on large-scale projects.\n\nThe \"observer storey steps\" feature allows players to see what's happening on other storeys without being physically present. This is useful for monitoring or strategic planning, giving players more flexibility in how they engage with their environment.\n\nMurder holes have also been adjusted to open storey floors and reveal what's below. This is particularly useful for players building castles or fortifications, as it adds a new layer of tactical depth. Admin ghosts can now see through line of sight as living bodies, enhancing their ability to monitor and interact with the game world.\n\nThese changes are now fully implemented and should be visible to all players who use storey-based interactions."
+                },
+                {
+                    "title": "Civ13: Help Guides and Documentation Updates",
+                    "body": "The \"Guide to Castles\" has been updated to include information about murder holes on upper storeys, helping players understand how to use these features effectively. The in-game Help guides have also been re-pinned to reflect these updates, ensuring players see the latest information. These changes are now live and should be visible to all players using the in-game Help system."
+                },
+                {
+                    "title": "Civ13: Line-of-Sight and Rendering Optimizations",
+                    "body": "Several changes have been made to improve how line-of-sight is calculated, especially for atoms (small objects) on storeys that the viewer cannot see. This reduces unnecessary rendering and improves performance, especially in large or complex environments. The game also avoids redoing the entire line-of-sight view when a player turns in place, which saves processing time and enhances responsiveness.\n\nThese optimizations are now fully integrated into the game and should be visible to all players who use line-of-sight features or manage complex environments."
+                },
+                {
+                    "title": "Civ13: Clean-Up and Resource Management",
+                    "body": "A change has been made to clean up temporary files created during stream saves and loads. This helps prevent clutter and improves the efficiency of the save/load process, making it easier for players and developers to manage game states. These improvements are now live and should be visible to all players who frequently save or load game states."
+                },
+                {
+                    "title": "DiscordPHP: Test Improvements and Stability",
+                    "body": "The DiscordPHP project has replaced live Discord tests with offline shape tests, which improves reliability and reduces dependency on external services. A change has also been made to stop the `MessageBuilder` from sending empty components on every message, which reduces unnecessary network traffic and improves performance. These changes are now merged and should benefit developers using DiscordPHP for more stable and efficient message handling."
+                },
+                {
+                    "title": "DiscordPHP: Release and Versioning",
+                    "body": "A new version, v10.78.1, has been released. This includes the improvements from the previous pull requests and is now available for use. Developers using DiscordPHP can update to this version to take advantage of the new features and fixes."
+                },
+                {
+                    "title": "Pocket-Stronghold-13: Feature Additions and Bug Fixes",
+                    "body": "A number of new features have been added to Pocket-Stronghold-13, including the ability to spawn wild animals around players, save and restore generated level changes, and skip lighting on buried rock and ungenerated filler. These changes enhance gameplay and allow for more dynamic and customizable environments. A bug related to the first-use emote cooldown has also been fixed, improving the user experience for players using emotes."
+                },
+                {
+                    "title": "Pocket-Stronghold-13: CI and Build System Improvements",
+                    "body": "The project now builds on BYOND 516.1689, which is the latest version of the game engine. This ensures compatibility with newer systems and improves performance. A fix has also been added to install 32-bit libcurl for the CI system, which resolved a dependency error that was preventing builds from completing successfully."
+                }
+            ],
+            "signoff": "",
+            "published_at": "2026-12-15T23:02:13+00:00"
+        },
+        {
             "key": "2026-12-14",
             "date": "2026-12-14",
             "headline": "Chemistry and Explosives Now Live in Civ13",
