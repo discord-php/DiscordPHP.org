@@ -1,6 +1,28 @@
 {
     "editions": [
         {
+            "key": "2026-12-16",
+            "date": "2026-12-16",
+            "headline": "Improved Stone Handling and Game Mode Flexibility in Civ13",
+            "intro": "This edition brings two major updates to Civ13, both of which enhance the player experience in meaningful ways. The first is a change to how stone blocks are handled, which makes resource management more efficient for builders and foragers. The second is the ability to switch between game modes on a server, giving hosts and players more control over how their sessions play out. These updates are now live and should be visible to anyone who uses the game regularly.",
+            "sections": [
+                {
+                    "title": "Civ13: Improved Stone Handling and Game Mode Switching",
+                    "body": "Players who gather or dig for stone now receive a single type of stone block that remembers the land it was found on. This change ensures that all stone blocks are the same kind, but they can only stack if they come from the same land. This makes resource management more efficient, especially for large-scale building projects. The new system also allows for more accurate tracking of where stone was gathered, which can be useful for players who want to use specific types of stone for certain structures or crafting.\n\nThe ability to switch between Team Deathmatch (TDM) and Fortress Mode on a single host is another major update. This vote only takes effect after the current game ends, ensuring that the switch happens at the right time. Hosts can also set a timer to force a shutdown if no round ends in time. This change improves flexibility for servers that host both game modes and allows for smoother transitions between them.\n\nBoth changes have been merged and are now part of the game. The stone handling update is particularly useful for players who manage large builds or rely on precise resource tracking. The game mode switching feature is a welcome addition for server hosts who want to offer variety without disrupting ongoing matches."
+                },
+                {
+                    "title": "Pocket Stronghold 13: Enhanced Server Management and Voting",
+                    "body": "Fortress Mode worlds now write a `serverdata.txt` file every 10 seconds, allowing the Discord bot to accurately track their status. This change ensures that the bot can correctly display the current state of the server, improving communication between players and admins. Previously, the bot could only see TDM status files, leading to outdated information after a mode switch.\n\nThe Fortress lobby now includes a vote to switch the server back to Team Deathmatch, similar to the feature added to the TDM Barracks. This allows for more flexibility in managing servers that host both game modes. The vote is handled through a new system that checks the host's status and ensures the switch is only initiated when appropriate.\n\nThese updates improve server management and allow for smoother transitions between game modes. Server hosts and players who use the Discord bot will notice the improved accuracy and responsiveness in tracking server status."
+                },
+                {
+                    "title": "Other Activity",
+                    "body": "- **Wiki Updates:** A pull request was merged for the Civ13 wiki, suggesting that documentation or content was updated. This may be useful for players or developers looking for more information.\n- **Branch Management:** Several branches were deleted or created, indicating ongoing development and cleanup. These changes are likely part of the development process but do not represent new features or changes to end users.\n- **Testing and CI:** Some pull requests were reviewed and commented on, with notes about test failures or fixes. These are internal development steps and not directly relevant to end users unless they affect the final release."
+                }
+            ],
+            "signoff": "A new feature is in progress and may be part of future updates.",
+            "published_at": "2026-12-16T23:01:43+00:00"
+        },
+        {
             "key": "2026-12-15",
             "date": "2026-12-15",
             "headline": "Storey Visibility and Interaction Improvements in Civ13",
