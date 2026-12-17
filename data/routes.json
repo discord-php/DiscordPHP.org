@@ -1,5 +1,5 @@
 {
-    "generated": "2026-12-16T23:02:12Z",
+    "generated": "2026-12-17T13:49:26Z",
     "discordphp": "f7e3a2de71cb4ab23544f774a1008166d85b3269",
     "release": "v10.78.1",
     "spec": {
@@ -1761,7 +1761,7 @@
                     ]
                 }
             ],
-            "mermaid": "classDiagram\n    direction LR\n    class Channel {\n        +startThread() POST channels/:channel_id/threads\n    }\n    class Member {\n        +remove() DELETE channels/:channel_id/thread-members/:user_id\n    }\n    class MemberRepository {\n        +freshen() GET channels/:channel_id/thread-members\n        +fetch() GET channels/:channel_id/thread-members/:user_id\n    }\n    class Thread {\n        +join() PUT channels/:channel_id/thread-members/@me\n        +leave() DELETE channels/:channel_id/thread-members/@me\n        +addMember() PUT channels/:channel_id/thread-members/:user_id\n        +removeMember() DELETE channels/:channel_id/thread-members/:user_id\n        +search() GET channels/:channel_id/threads/search\n    }\n    class ThreadRepository {\n        +save() POST channels/:channel_id/threads\n        +archived() GET channels/:channel_id/threads/archived/private\n        +archived() GET channels/:channel_id/threads/archived/public\n        +archived() GET channels/:channel_id/users/@me/threads/archived/private\n    }\n    Channel *-- ThreadRepository : threads\n    Thread *-- MemberRepository : members"
+            "mermaid": "classDiagram\n    direction LR\n    class Channel {\n        +startThread() POST channels/:channel_id/threads\n    }\n    class Member {\n        +remove() DELETE channels/:channel_id/thread-members/:user_id\n    }\n    class MemberRepository {\n        +freshen() GET channels/:channel_id/thread-members\n        +fetch() GET channels/:channel_id/thread-members/:user_id\n    }\n    class Thread {\n        +join() PUT channels/:channel_id/thread-members/@me\n        +leave() DELETE channels/:channel_id/thread-members/@me\n        +addMember() PUT channels/:channel_id/thread-members/:user_id\n        +removeMember() DELETE channels/:channel_id/thread-members/:user_id\n        +search() GET channels/:channel_id/threads/search\n    }\n    class ThreadRepository {\n        +save() POST channels/:channel_id/threads\n        +archived() GET channels/:channel_id/threads/archived/private\n        +archived() GET channels/:channel_id/threads/archived/public\n        +archived() GET channels/:channel_id/users/@me/threads/archived/private\n    }\n    Thread *-- MemberRepository : members\n    Channel *-- ThreadRepository : threads"
         },
         {
             "name": "Gateway",
@@ -3779,7 +3779,7 @@
                     "sentBy": [
                         {
                             "class": "InviteRepository",
-                            "fqcn": "Discord\\Repository\\Channel\\InviteRepository",
+                            "fqcn": "Discord\\Repository\\Guild\\InviteRepository",
                             "member": "fetch()"
                         }
                     ]
@@ -3798,7 +3798,7 @@
                     "sentBy": [
                         {
                             "class": "InviteRepository",
-                            "fqcn": "Discord\\Repository\\Channel\\InviteRepository",
+                            "fqcn": "Discord\\Repository\\Guild\\InviteRepository",
                             "member": "delete()"
                         }
                     ]
