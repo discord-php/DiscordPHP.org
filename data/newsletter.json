@@ -1,6 +1,40 @@
 {
     "editions": [
         {
+            "key": "2026-12-17",
+            "date": "2026-12-17",
+            "headline": "Cooking and Food Handling Improvements in Civ13",
+            "intro": "This edition brings a series of updates focused on improving the way players handle food and cooking in Civ13. The most significant change is the ability to use fired clay bowls to serve stew and cooked meals, which makes the use of clay bowls more intuitive and practical. These updates also include enhancements to the food and nutrition system, allowing players to squeeze citrus fruits into juice for feeding vitamins to characters. These changes are now live and should be visible to all players who engage with food preparation and resource management in the game.",
+            "sections": [
+                {
+                    "title": "Civ13: Cooking and Food Handling Improvements",
+                    "body": "Players of Civ13 will now be able to use fired clay bowls to serve stew and cooked meals. Previously, clay bowls were treated like drinks vessels, and pots only accepted wooden or snack bowls. This change makes it easier for players to use clay bowls, which are the first type of bowl most players can craft. To use this feature, simply place an empty fired clay bowl on a pot of stew or a cooked meal to serve the food.\n\nA new feature allows players to squeeze lemons, limes, and oranges into juice, which can then be used to feed vitamins to characters. This adds a new layer of resource management and nutrition in the game. To use this feature, place a lemon, lime, or orange on a juicer or similar tool to create citrus juice, then feed it to a character to gain vitamins. This change is still under review and not live on any server."
+                },
+                {
+                    "title": "Valgorithms/Pocket-Stronghold-13: Admin and Server Management Improvements",
+                    "body": "Admins can now shut down, update, and delete fortresses directly from the lobby roster. This makes server management more efficient and user-friendly. This change is now live and should be visible to all admins and moderators of Pocket Stronghold 13 servers."
+                },
+                {
+                    "title": "Valgorithms/Pocket-Stronghold-13: Security and Randomness Improvements",
+                    "body": "Admin href tokens, which are used to secure admin links, are now generated using a ChaCha20 CSPRNG (Cryptographically Secure Pseudorandom Number Generator) instead of a predictable `rand()` function. This makes the tokens more secure and less vulnerable to guessing. This change is now live and should be visible to all admins and developers of Pocket Stronghold 13."
+                },
+                {
+                    "title": "Valgorithms/Pocket-Stronghold-13: CI/CD and Build Process Fixes",
+                    "body": "A fix was implemented to prevent the CI (Continuous Integration) process from timing out during long-running tests. The issue was caused by incorrectly attaching the `-DCIBUILDING` flag to the wrong task in the build process. This change ensures that tests complete within a reasonable time. This change is now live and should be visible to all developers and maintainers of Pocket Stronghold 13."
+                },
+                {
+                    "title": "Valgorithms/Pocket-Stronghold-13: Bug Fixes and UI Improvements",
+                    "body": "A bug was fixed where the strip window (used to remove items from corpses) would fail to display when a body was wearing boots. This issue affected nearly all corpses and living dwarves, so the fix ensures the window now works correctly. This change is now live and should be visible to all players of Pocket Stronghold 13 who interact with corpses or loot items."
+                },
+                {
+                    "title": "Valgorithms/Pocket-Stronghold-13: Fortress Management Enhancements",
+                    "body": "A new feature allows a fortress to continue running even if it cannot cleanly shut down. This prevents the fortress from restarting as if it had crashed, which can disrupt ongoing operations. This change is now live and should be visible to all admins and players of Pocket Stronghold 13 who manage fortresses.\n\n—  \nThe Valithor team"
+                }
+            ],
+            "signoff": "",
+            "published_at": "2026-12-17T23:02:03+00:00"
+        },
+        {
             "key": "2026-12-16",
             "date": "2026-12-16",
             "headline": "Improved Stone Handling and Game Mode Flexibility in Civ13",
