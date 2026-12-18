@@ -1,6 +1,40 @@
 {
     "editions": [
         {
+            "key": "2026-12-18",
+            "date": "2026-12-18",
+            "headline": "Research Book and Admin Link Enhancements in Civ13",
+            "intro": "This edition brings two major updates to Civ13 that improve both the efficiency of research and the security of admin functions. The most significant change is the ability to write every known chapter of the research book in one go, which streamlines the process of completing the book and saves players time. Additionally, a new security feature has been added to admin links, requiring per-admin secrets to prevent unauthorized access. These updates are now live and should be visible to all players and admins who use these features.",
+            "sections": [
+                {
+                    "title": "Civ13: Research Book Improvements",
+                    "body": "Players of Civ13 can now complete the research book by writing every known chapter in a single action. Previously, players had to navigate through each chapter individually, which was time-consuming and inefficient. This change makes the process much smoother and faster, especially for those who want to finish the book quickly. The feature was verified and merged, and it is now available in the latest version of the game. Players who use the research book will notice this change, as they can now complete it without having to go through each chapter one by one."
+                },
+                {
+                    "title": "Civ13: Admin Link Security",
+                    "body": "A new feature has been introduced to enhance the security of admin links by using per-admin secrets. This change prevents unauthorized access to admin functions by requiring a secret token for each admin. The feature was reviewed and merged, and it is now part of the game's codebase. Admins who use these links will notice the change, as they will need to provide their secret token to access admin functions. This update improves the overall security of the game and ensures that only verified admins can perform sensitive actions."
+                },
+                {
+                    "title": "Pocket-Stronghold-13: Personality Needs and Focus",
+                    "body": "A new system has been added to Pocket-Stronghold-13 that tracks personality needs and focus. This system allows players to manage their characters' needs and focus levels, which can affect various aspects of gameplay. The feature was merged and is now part of the game's codebase. Players who manage their characters' personalities will benefit from this change, as it provides a more detailed and nuanced way to manage their characters. This update adds depth to character management and enhances the overall gameplay experience."
+                },
+                {
+                    "title": "Pocket-Stronghold-13: Conversation-Driven Bonds and Grudges",
+                    "body": "A new feature has been introduced that allows players to form bonds and grudges through conversations. This change enhances the social interactions between characters, making the game more engaging and realistic. The feature was merged and is now part of the game's codebase. Players who interact with other characters will notice this change, as their relationships can now be influenced by their conversations. This update adds a new layer of depth to character interactions and makes the game more immersive."
+                },
+                {
+                    "title": "Pocket-Stronghold-13: Interrogation and Justice Tabs",
+                    "body": "A new system has been added to Pocket-Stronghold-13 that allows players to conduct interrogations and manage justice tabs. This change provides players with more tools to handle legal and investigative scenarios in the game. The feature was merged and is now part of the game's codebase. Players who engage in legal or investigative activities will benefit from this change, as they have more options to manage these scenarios. This update enhances the game's depth and provides players with more strategic options."
+                },
+                {
+                    "title": "Pocket-Stronghold-13: Roadmap Documentation",
+                    "body": "The roadmap for porting gameplay features from Dwarf Fortress was updated to reflect the completion of several key features. This change ensures that the development team and players have a clear understanding of what has been implemented and what remains to be done. The updates were merged and are now part of the game's documentation. Developers and players who follow the roadmap will benefit from this change, as it provides a clear overview of the project's progress. This update helps keep the development process transparent and ensures that everyone is aligned with the project's goals."
+                }
+            ],
+            "signoff": "The Valithor team",
+            "published_at": "2026-12-18T23:15:53+00:00"
+        },
+        {
             "key": "2026-12-17",
             "date": "2026-12-17",
             "headline": "Cooking and Food Handling Improvements in Civ13",
