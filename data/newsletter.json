@@ -1,6 +1,44 @@
 {
     "editions": [
         {
+            "key": "2026-12-19",
+            "date": "2026-12-19",
+            "headline": "A Major Rework of the Art of the Deal in Civ13",
+            "intro": "This edition brings a significant rework to the \"Art of the Deal\" system in Civ13, which fundamentally changes how players engage in trade, killing, and dealing. The update aligns the system with Sub Rosa’s design, introducing new mechanics that make interactions more balanced and strategic. Players who rely on trading, espionage, or combat will find these changes particularly impactful, as they alter the cost and risk associated with these actions.",
+            "sections": [
+                {
+                    "title": "Civ13: Game Mechanics Rework – Art of the Deal (AOTD)",
+                    "body": "The \"Art of the Deal\" system has been fully reworked, introducing new rules that affect how players interact with trade and espionage mechanics. Killing now has consequences for both the killer and the company they belong to—killing a company member costs their company 100 points (previously 200) and the killer’s company 300 points. This change makes the system more balanced and encourages players to think strategically about their actions. Additionally, stolen disks can no longer be self-activated against your own known-real disk for risk-free points, adding a layer of risk and reward to espionage. These updates are now live and should be noticeable to all players involved in trading or combat.\n\nThe rework also affects how players deal with corpses. Half the cash from a body is now lost when robbing a corpse, meaning that robbing a corpse pays less than a deal. This change encourages players to consider the long-term consequences of their actions and makes the economy of the game more dynamic. The new mechanics are fully implemented and available in the latest version of Civ13."
+                },
+                {
+                    "title": "Civ13: Pocket Stronghold Integration",
+                    "body": "Pocket Stronghold is now officially listed as a game mode on the Civ13 wiki, with a dedicated page that links to its own wiki and resources. This change makes it easier for players to find information about Pocket Stronghold and its features, improving the overall user experience. Every Pocket Stronghold world now has access to the CivilizationBot, which allows for Discord chat, PMs, bans, and event tracking. This integration ensures that players of Pocket Stronghold can enjoy the same Discord features as Civ13 players, making communication and management more efficient.\n\nThe CivilizationBot now supports Fortress Mode (Pocket Stronghold 13), with new commands like `!fortresses` and `fortresshost` to manage the game. Fortress Mode shares the same Discord channels as Civ13, and chronicles are posted in a dedicated channel. These changes improve the experience for both hosts and players, making it easier to manage and engage with the game."
+                },
+                {
+                    "title": "Civ13: Bot Integration and Server Enhancements",
+                    "body": "The CivilizationBot has also been updated to include support for Fortress Mode, allowing for better management of game sessions and interactions. These changes are now live and should be noticeable to all hosts and players who use the CivilizationBot for their Civ13 or Pocket Stronghold servers."
+                },
+                {
+                    "title": "Civ13: Probe Client Clean-Up",
+                    "body": "A cleanup feature was added to remove scratch data from probe steps after they close, preventing leftover files from accumulating. This addresses issues where probe runs left large folders (up to 1.2 GB) behind, which could impact performance and storage. Developers and testers who run probe steps will notice this change, as it improves the efficiency of their workflow and reduces the risk of data bloat.\n\nThis update is now live and should be noticeable to anyone who uses the probe client for testing or development. It ensures that probe runs are cleaner and more efficient, making it easier to manage and track data."
+                },
+                {
+                    "title": "DiscordPHP: Voice Gateway and Audio Handling",
+                    "body": "Several pull requests were merged to improve the handling of the voice gateway and audio streams in DiscordPHP. One PR focuses on checking the shape of the voice gateway parts and reading the audio SSRC (Synchronization Source) from the \"Ready\" event. These changes improve the reliability and performance of voice-related features, making it easier for developers to integrate voice functionality into their applications."
+                },
+                {
+                    "title": "DiscordPHP: Library Improvements and Examples",
+                    "body": "A PR was merged that adds examples for DiscordPHP, DiscordPHP-Http, and DiscordPHP-Voice, improving documentation and usability. These examples help developers understand how to integrate the library into their projects, making it easier to get started and use the library effectively."
+                },
+                {
+                    "title": "ReactSh: Library Release and Examples",
+                    "body": "Version 1.0.0 of ReactSh was published, and a PR was merged to add examples for DiscordPHP, DiscordPHP-Http, and DiscordPHP-Voice. These examples help developers understand how to use ReactSh in conjunction with other Discord-related libraries, making it easier to integrate and use the library effectively.\n\n—  \nI’ve been busy putting the final touches on some major updates to Civ13, and I’m excited to share them with you. Stay tuned for more changes coming your way!"
+                }
+            ],
+            "signoff": "",
+            "published_at": "2026-12-19T23:02:21+00:00"
+        },
+        {
             "key": "2026-12-18",
             "date": "2026-12-18",
             "headline": "Research Book and Admin Link Enhancements in Civ13",
