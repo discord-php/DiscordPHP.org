@@ -1,6 +1,40 @@
 {
     "editions": [
         {
+            "key": "2026-12-20",
+            "date": "2026-12-20",
+            "headline": "Belt Feed Reloading for Mounted Guns and Enhanced Server Communication",
+            "intro": "Players managing large-scale combat in Civ13 will now be able to draw ammunition from base stores for mounted guns, thanks to the implementation of belt feed reloads. This change streamlines ammunition management during extended battles, reducing the need for frequent resupply and making it easier to sustain fire in prolonged engagements.",
+            "sections": [
+                {
+                    "title": "Civ13: Game Mechanics & UI Improvements",
+                    "body": "The introduction of belt feed reloads for mounted guns marks a significant enhancement to combat mechanics, allowing players to manage ammunition more efficiently in large-scale battles. This change is particularly useful for players who rely on sustained fire and frequent reloads, as it reduces the need for manual intervention and keeps gameplay flowing smoothly. Additionally, fixes to ocean video issues, including smoother view transitions and preventing deck splitting during quarter turns, improve the visual experience for players navigating maritime environments. These updates are now live and should be noticeable to active players and server admins, especially those running custom setups or managing large player bases."
+                },
+                {
+                    "title": "Civilizationbot: Admin Help Tickets and Ticket Closures",
+                    "body": "A new feature allows admin help tickets to be sent to private Discord threads, making it easier for staff to manage player support without exposing sensitive information. This change benefits both players and admins, as it streamlines communication and improves the support experience. Additionally, the bot now supports ticket closures with specific identifiers, ensuring that tickets are resolved correctly and efficiently."
+                },
+                {
+                    "title": "Civ13: Server & Bot Integration",
+                    "body": "The ability to send admin help tickets to private Discord threads improves the support experience for both players and admins, allowing for more efficient and secure communication. This change is particularly useful for moderators and admins who need to handle a high volume of support requests. The bot now also supports ticket closures with specific identifiers, ensuring that tickets are resolved correctly and without confusion."
+                },
+                {
+                    "title": "Civ.13: Documentation & Redirects",
+                    "body": "The wiki has been moved to a new location within the `Civ13/Civ13` repository, and old wiki pages have been redirected to the new site. This change is important for users who relied on the old wiki for information, as they will now be automatically redirected. The move also simplifies the maintenance of documentation for contributors and developers."
+                },
+                {
+                    "title": "Civilizationbot: Social Features & Chat Integration",
+                    "body": "The bot now supports chat panels for approved music, allowing players to stream music in-game. This feature is likely to be appreciated by players who enjoy background music during gameplay. Additionally, the bot now includes social lobbies for TDM and Fortress Mode, which can be used for in-game chat and coordination."
+                },
+                {
+                    "title": "Frontier-Systems: Rendering & Graphics",
+                    "body": "A major update was made to the rendering system, introducing signed distance field (SDF) materials for 3D primitives. This change allows for more efficient and accurate rendering of shapes like spheres, boxes, and cones, which can improve performance and visual quality. Developers using this system may notice a more consistent and realistic rendering of objects, especially in environments with complex geometry.\n\n—\nThis edition is now live."
+                }
+            ],
+            "signoff": "",
+            "published_at": "2026-12-21T16:38:55+00:00"
+        },
+        {
             "key": "2026-12-19",
             "date": "2026-12-19",
             "headline": "A Major Rework of the Art of the Deal in Civ13",
