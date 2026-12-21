@@ -1,6 +1,40 @@
 {
     "editions": [
         {
+            "key": "2026-12-21",
+            "date": "2026-12-21",
+            "headline": "Faction Transparency and Enhanced Movement in Civ13",
+            "intro": "Players managing factions in Civ13 now have greater visibility into member activities, thanks to a new feature that shows which members are farming, hauling, or cutting wood while away. It is part of a broader effort to bring advanced faction management tools from Pocket Stronghold to Civ13, enhancing the overall strategic depth of the game.",
+            "sections": [
+                {
+                    "title": "Faction Work Details and Away Member Jobs",
+                    "body": "A new feature has been added to Civ13 that displays which faction members are engaged in specific activities like farming, hauling, or cutting wood while they are away. These details are visible to all members, but only the leader or someone with the \"stores\" power can set them. This change brings greater transparency and coordination within factions, helping leaders manage resources and tasks more effectively. The feature was merged and is now live, allowing players to track member activities through the \"Faction\" tab in the game interface.\n\n- Improved visibility into member roles and responsibilities\n- Enhanced coordination for resource management\n- Ongoing integration with other faction tools from Pocket Stronghold"
+                },
+                {
+                    "title": "Storey and Movement Adjustments",
+                    "body": "Several improvements have been made to how objects and characters behave on different storeys (floors) of buildings and vehicles. For example, items that move on a moving deck are now drawn off the deck, and shut doors no longer block sight from upstairs. These changes enhance the realism and usability of multi-storey environments and vehicles, making movement and object placement more intuitive. The updates are now live and affect how players position and interact with objects in the game world."
+                },
+                {
+                    "title": "Thorium Reactor Implementation",
+                    "body": "Players can now build and fuel thorium reactors from ore on persistent worlds, opening up new possibilities for advanced technology and resource management. New ores like monazite sand (thor,ium) and beryl (beryllium) have been added, along with new salts and recipes for fuel fabrication. This change expands the game's technological depth and encourages players to explore more complex engineering and resource strategies. The feature was merged and is now available in persistent worlds, allowing players to experiment with thorium reactors and their associated recipes."
+                },
+                {
+                    "title": "Launcher Improvements",
+                    "body": "The Civ13 launcher has received several updates, including support for friends, direct messages, and ticket replies through the SDK companion. The launcher now wraps the footer instead of cutting off controls, improving the user experience. These changes make it easier for server hosts and players to manage their Civ13 experience, offering more streamlined communication and support options. The updated launcher is now live and can be used to enhance server management and player interactions."
+                },
+                {
+                    "title": "Trigger Text and Parsing Improvements",
+                    "body": "The parser for triggered abilities in DiscordPHP-MTGPocket has been restructured into a table format in `TriggerText`, making it easier to manage and extend. This change simplifies how the game reads and processes triggered abilities, allowing for more flexible and readable definitions. Developers and players using MTGPocket will benefit from this improved parsing system, which supports custom card creation and game modifications. The update was merged and is now part of the latest version of the project."
+                },
+                {
+                    "title": "Selector Language for Targets and Filters",
+                    "body": "A new language called `Selector` has been introduced to unify how the game handles targets, filters, and groups of permanents. This reduces code duplication and makes it easier to define complex selection criteria. Developers and advanced players who create or modify game rules will find this new syntax particularly useful, as it streamlines the process of defining targets and filters. The feature was merged and is now available, offering a more efficient and readable way to handle selection logic in game rules and custom cards."
+                }
+            ],
+            "signoff": "",
+            "published_at": "2026-12-21T23:02:33+00:00"
+        },
+        {
             "key": "2026-12-20",
             "date": "2026-12-20",
             "headline": "Belt Feed Reloading for Mounted Guns and Enhanced Server Communication",
