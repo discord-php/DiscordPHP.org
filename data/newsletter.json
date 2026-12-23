@@ -1,6 +1,40 @@
 {
     "editions": [
         {
+            "key": "2026-12-22",
+            "date": "2026-12-22",
+            "headline": "Enhanced Tilted View Realism and Submarine Visuals in Civ13",
+            "intro": "Players using the Tilted View (2.5D) mode now enjoy a more immersive experience, with improved object orientation and new underwater visual effects. These changes make the game feel more lifelike and responsive, especially for those who rely on the Tilted View for strategic gameplay or visual storytelling.",
+            "sections": [
+                {
+                    "title": "Civ13 (Game Engine) – Tilted View Realism",
+                    "body": "Developers and players using the Tilted View mode now see lockers, vending machines, and water coolers facing the correct direction relative to walls. Previously, these objects would show their front-facing image even when turned around, making them look odd. Now, they turn their back to the wall they're standing at, improving visual realism. This change helps players better understand their environment, especially in complex or multi-room settings.\n\nA frame ship with its engine off now behaves like a sailing ship: it tacks into the wind, never points into it, and drops anchor at the end of its journey. This change improves the realism of sailing mechanics in the Tilted View, making naval gameplay more intuitive and engaging for players who enjoy maritime strategies."
+                },
+                {
+                    "title": "Enhanced Submarine Gun Effects",
+                    "body": "Submarines now have visual effects when firing their hull guns underwater. A puff of bubbles appears at the muzzle, the slug travels through the water, and a trail of bubbles follows. Inside the hull, the barrel kicks back. These effects are drawn using a new script, and the engine now recognizes these new visual elements. This adds a layer of immersion for players using submarines, making underwater combat more dynamic and visually satisfying."
+                },
+                {
+                    "title": "Civ13 (Game Engine) – Improved NPC and Vehicle Behavior",
+                    "body": "Several pull requests were merged that improved how NPCs and vehicles are rendered and behave in the Tilted View. This includes smoother movement, better visual clarity, and more accurate interactions with the environment. These changes enhance the overall gameplay experience, especially for players who rely on the Tilted View for strategic or narrative-driven gameplay."
+                },
+                {
+                    "title": "DiscordPHP-MTGPocket – Enhanced Game Interaction Logic",
+                    "body": "The game now supports more complex interaction logic, including handling player actions, costs, and effects. For example, players can now activate abilities that affect other players or the game state, with clear rules on how choices are made and how effects are applied. This makes the game more dynamic and engaging, especially for those who enjoy strategic or competitive play."
+                },
+                {
+                    "title": "Civ13 Core (Game Engine) – Stability and Feature Enhancements",
+                    "body": "Several pull requests were merged that fixed bugs and improved the stability of the game engine. These included fixes for rendering issues, memory management, and interaction logic. These changes ensure a smoother and more reliable experience for all players, especially those who engage in complex or long-running gameplay sessions."
+                },
+                {
+                    "title": "Civ13 GitHub Pages – Documentation in Progress",
+                    "body": "A new branch was created for documentation work, suggesting that changes to the website or documentation are in progress. This could include updates to guides, tutorials, or other resources for players and developers. This indicates that the team is committed to improving accessibility and support for the community.\n\n—\nValithor is committed to making Civ13 and its ecosystem better for everyone. Thank you for being part of this journey."
+                }
+            ],
+            "signoff": "",
+            "published_at": "2026-12-23T00:23:32+00:00"
+        },
+        {
             "key": "2026-12-21",
             "date": "2026-12-21",
             "headline": "Faction Transparency and Enhanced Movement in Civ13",
