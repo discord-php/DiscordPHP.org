@@ -1,6 +1,40 @@
 {
     "editions": [
         {
+            "key": "2026-12-23",
+            "date": "2026-12-23",
+            "headline": "Enhanced Agent Management and Improved Game Stability in Civ13",
+            "intro": "Players and server hosts using Civ13 now have greater control over agent operations through a new \"Transfer agents tab\" in the launcher. This feature allows for detailed status tracking and direct management of agents across multiple regions, making it easier to maintain and scale server setups. The change is particularly valuable for developers and hosts who manage complex, multi-server environments.",
+            "sections": [
+                {
+                    "title": "Civ13 (Civ13/Civ13) – Bug Fixes and Game Mechanics Improvements",
+                    "body": "A series of bugs related to game mechanics have been addressed, improving the stability and fairness of the game. For instance, the behavior of the \"boiling pot\" was clarified after testing confirmed the correct use of the `round()` function in BYOND, resolving an issue where the pot re-processed BOIL_MAP output unnecessarily. Other fixes include improvements to gladiator matches, wood drop mechanics, and client-side behavior, all of which contribute to a smoother and more predictable gameplay experience. These changes are now live and should be noticeable to players and server hosts who rely on consistent mechanics.\n\n- Fixed issues with gladiator match outcomes\n- Improved wood drop behavior for better resource management\n- Enhanced client-side stability for smoother gameplay"
+                },
+                {
+                    "title": "Civ13 (Civ13/Civ13) – New Features and UI Enhancements",
+                    "body": "A new \"Transfer agents tab\" has been added to the launcher, providing detailed status and control over agent operations. This feature is crucial for server hosts and developers managing multiple regions, as it allows for starting, stopping, and restarting agents, as well as viewing logs and status information. Additionally, a pull request to serve player records through Discord Activity was opened, allowing players to access their data without exposing the server's ports. This is a convenience for players and improves security for hosts."
+                },
+                {
+                    "title": "Civ13 (Civ13/Civ13) – Game Balance and Mechanics Adjustments",
+                    "body": "Several commits were made to the game's core mechanics, including adjustments to how crops grow in winter and how certain game objects behave. These changes are likely to affect players who rely on farming or resource management, and they may require further testing to ensure they work as intended. While these changes are still in progress, they represent an ongoing effort to refine and improve the game's balance and realism."
+                },
+                {
+                    "title": "DiscordPHP-MTGPocket (Valgorithms/DiscordPHP-MTGPocket) – Rule Interpretation and Card Support",
+                    "body": "The library has been updated to better interpret Magic: The Gathering rules, ensuring that keyword abilities like \"prowl\" and \"epic\" are read as defined by the rules. Cards such as \"landcycling\" and \"splice onto instant or sorcery\" are now supported, improving the accuracy of gameplay for players and developers using the library. These changes have significantly expanded the library's card support, now covering over 91% of Modern cards."
+                },
+                {
+                    "title": "DiscordPHP-MTGPocket (Valgorithms/DiscordPHP-MTGPocket) – Game Mechanics and Rule Expansion",
+                    "body": "Additional improvements have been made to the game's rule interpretation, including support for effects that trigger when a permanent enters the battlefield, such as \"riot,\" \"unleash,\" and \"devour.\" These changes allow for more complex interactions and are likely to affect players who use these cards in their decks. The library also now supports more cards that interact with graveyards, opponents, and other game states, enhancing the depth and variety of gameplay."
+                },
+                {
+                    "title": "Civilizationbot (Valgorithms/Civilizationbot) – Bug Fixes and Compatibility Improvements",
+                    "body": "A pull request was merged to fix issues with how BYOND numeric booleans are handled in the agent bridge and game data. This change ensures that the game correctly interprets flags and booleans, which is important for both players and developers. The fix was implemented across multiple files, including tests and core game logic, and it improves the reliability of the game's data handling."
+                }
+            ],
+            "signoff": "",
+            "published_at": "2026-12-24T06:33:54+00:00"
+        },
+        {
             "key": "2026-12-22",
             "date": "2026-12-22",
             "headline": "Enhanced Tilted View Realism and Submarine Visuals in Civ13",
