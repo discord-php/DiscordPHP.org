@@ -1,6 +1,40 @@
 {
     "editions": [
         {
+            "key": "2026-12-24",
+            "date": "2026-12-24",
+            "headline": "Enhanced Streaming Performance and Real-Time Stability in Rigmesh",
+            "intro": "Players and developers relying on real-time streaming for VR and remote collaboration now benefit from improved performance and stability across multiple Rigmesh components.",
+            "sections": [
+                {
+                    "title": "Valgorithms/rigmesh – Streaming Performance & Stability Improvements",
+                    "body": "A series of performance and stability fixes and optimizations were merged, including improvements to H.264 encoding, UDP burst handling, and keyframe diagnostics. These changes help reduce latency and improve reliability for users on Windows and Linux. A new feature was added to default Windows to `ddagrab`, which improves frame flushing and enables Direct Mouse Mode and a docked UI for better control. These updates are particularly beneficial for developers and end-users in VR and remote collaboration environments where real-time streaming is critical."
+                },
+                {
+                    "title": "Valgorithms/rigmesh – Realtime Streaming Optimization",
+                    "body": "A major performance update was merged, introducing single-scale NV12 encoding with 4 threads, AEAD skip-CRC negotiation, and a 1400B LAN MTU. These changes improve streaming efficiency and reduce latency for local networks. The update also includes WebSocket backpressure and a Remote Cursor toggle, which help manage bandwidth and improve user experience. This is a significant release for users of real-time streaming applications, especially in low-latency scenarios where performance and reliability are key."
+                },
+                {
+                    "title": "Valgorithms/rigmesh – Test & Debugging Enhancements",
+                    "body": "A test improvement was merged to make the LiveVideoStreamer restart test event-driven with an 8-second timeout. This helps catch issues more reliably during testing. A test fix was also merged to use a nonexistent encoder to test `ddagrab` fallback deterministically, ensuring consistent behavior across platforms. These changes benefit developers and QA teams working on rigmesh, helping them test and debug streaming features more effectively."
+                },
+                {
+                    "title": "Valgorithms/rigmesh-peripherals – HID (Human Interface Device) Enhancements",
+                    "body": "A new feature was added to support `MOVE_ABS` absolute pointer mode and full US-ANSI keyboard mappings, improving input handling for devices like mice and keyboards. A performance improvement was also merged, introducing NOACK fire-and-forget bridge mode and batch pointer coalescing, which reduces latency and improves responsiveness. These changes are particularly useful for users of high-precision input devices and developers working on input drivers for VR and remote control applications."
+                },
+                {
+                    "title": "Valgorithms/rigmesh-transport – UDP Performance & Stability",
+                    "body": "A performance improvement was merged to replace the single-packet React Datagram socket with a non-blocking batch drain loop, sending up to 256 packets per tick. This reduces overhead and improves throughput. Another fix was merged to increase the receive and send buffer sizes to 4MB for keyframe bursts, which helps prevent packet loss during high-bandwidth video streams. These changes are critical for users relying on UDP for real-time data transfer, especially in applications like VR and remote collaboration."
+                },
+                {
+                    "title": "Valgorithms/rigmesh-stream – Stream Codec & Protocol Enhancements",
+                    "body": "A performance update was merged to add AEAD skip-CRC negotiation and session MTU/cursor negotiation, which improves efficiency and reduces overhead in encrypted streams. A micro-optimization was also merged to improve packet reassembly and GPU filter probing, enhancing performance in video streaming applications. These changes are important for developers and users of real-time video streaming, especially in environments requiring low latency and high reliability."
+                }
+            ],
+            "signoff": "",
+            "published_at": "2026-12-24T23:02:44+00:00"
+        },
+        {
             "key": "2026-12-23",
             "date": "2026-12-23",
             "headline": "Enhanced Agent Management and Improved Game Stability in Civ13",
