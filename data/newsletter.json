@@ -1,6 +1,36 @@
 {
     "editions": [
         {
+            "key": "2026-12-25",
+            "date": "2026-12-25",
+            "headline": "Enhanced Network Security and Stability in Rigmesh",
+            "intro": "Players and developers who rely on Rigmesh for secure, reliable network operations now benefit from improved security and stability features, including advanced encryption, better access controls, and enhanced network behavior across different environments.",
+            "sections": [
+                {
+                    "title": "Rigmesh Network and Security Enhancements",
+                    "body": "A major update to the Rigmesh network stack was merged, integrating the `rigmesh-network` submodule and adding scoped IPC and Discord controls. This change improves the security and reliability of network communication, especially for Android users. The update also includes advanced security features such as multi-cipher support, session rekeying, and strict access controls. These changes are now live and will benefit developers and users who rely on Rigmesh for secure, reliable network operations.\n\nThe Android version of Rigmesh received several updates, including support for adaptive encryption, failover mechanisms, and SSRF guards. These changes improve the security and reliability of network connections on Android devices, especially in environments with public Wi-Fi or metered networks. The update also includes support for SOCKS5 and HTTP CONNECT proxy protocols, expanding the range of network configurations that can be used. These changes are now live and will benefit users who rely on Rigmesh for secure, flexible network operations."
+                },
+                {
+                    "title": "Civ13 Bug Fixes and Performance Improvements",
+                    "body": "A number of bug fixes and performance optimizations were merged into the Civ13 codebase. These changes address issues with region transfers and vehicle state parity, ensuring that Gaia-Atlantic regions now maintain consistent state during travel. Another PR optimizes persistence load and save operations, reducing the time required to process save files and improving the efficiency of the persistence system. These updates are important for players who experience lag or instability when loading or saving game states. The changes are now live in the master branch."
+                },
+                {
+                    "title": "Rigmesh Network Protocol and Security Improvements",
+                    "body": "A major update to the Rigmesh network protocol was merged, including improvements to the handling of FIFO queues, per-candidate timeouts, and expanded SSRF guards. These changes enhance the reliability and security of network communication, especially in environments with unstable or high-latency connections. The update also includes improvements to the handshake and keepalive mechanisms, ensuring that connections remain stable and secure. These changes are now live and will benefit users and developers who rely on Rigmesh for secure, reliable network operations."
+                },
+                {
+                    "title": "Rigmesh Jobs Integration and Automation",
+                    "body": "A branch was created to integrate Rigmesh jobs into the Civ13 byond-devtools project. This suggests that the project is being enhanced to support automated job processing, which could improve the efficiency of development workflows or server management. While no specific details were provided, the branch creation indicates that this integration is in progress and may be merged in the future."
+                },
+                {
+                    "title": "Stream-Avatar and Kepler Station Updates",
+                    "body": "A number of pull requests were merged, including updates to the stream-avatar project. These changes likely involve improvements to the avatar streaming system, such as bug fixes, performance optimizations, or new features. While no specific details were provided, the merged pull requests suggest that the system is being actively developed and refined to improve the user experience.\n\nSeveral pull requests were opened and merged, including updates to the Kepler Station system. These changes likely involve improvements to the user interface, system stability, or integration with other projects like Civ13. While no specific details were provided, the merged pull requests suggest that the system is being actively developed and refined to improve the user experience."
+                }
+            ],
+            "signoff": "",
+            "published_at": "2026-12-25T23:01:59+00:00"
+        },
+        {
             "key": "2026-12-24",
             "date": "2026-12-24",
             "headline": "Enhanced Streaming Performance and Real-Time Stability in Rigmesh",
