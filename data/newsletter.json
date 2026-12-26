@@ -1,6 +1,40 @@
 {
     "editions": [
         {
+            "key": "2026-12-26",
+            "date": "2026-12-26",
+            "headline": "Expanded Network Security and Smarter Tunneling in Rigmesh",
+            "intro": "Players and developers who rely on Rigmesh for secure, reliable network operations now benefit from enhanced security protocols and smarter tunneling capabilities, including improved cross-platform interop and more robust error handling.",
+            "sections": [
+                {
+                    "title": "Valgorithms/rigmesh-android – Android VpnService and Network Tunnel Improvements",
+                    "body": "The Android VpnService has been enhanced with Phase 2 features, including a live Kotlin NetworkTunnelClient and improved cross-runtime PHP interop CI. These changes improve the reliability of network tunnels and allow for better integration between Android and PHP-based services. Developers using this for network tunneling or cross-platform communication will notice smoother operation and more robust error handling. The changes are merged and ready for use."
+                },
+                {
+                    "title": "Valgorithms/rigmesh – Network Integration and Tooling Enhancements",
+                    "body": "The rigmesh project has integrated Phase 2 L3 VPN support, a native TUN bridge, and peripheral presets. A new CLI subcommand, `serve-network`, has been added for live network testing. These changes are aimed at developers and system administrators who manage complex network environments. The features are merged and ready for use in development and testing."
+                },
+                {
+                    "title": "Valgorithms/rigmesh – Submodule and Dependency Management",
+                    "body": "Several submodules have been updated, including rigmesh-security, rigmesh-stream, and rigmesh-android. These updates ensure compatibility and bring in new features from the latest versions of these components. Developers using rigmesh as a dependency or building on top of it will benefit from these changes. The updates are merged and should be reflected in the next release."
+                },
+                {
+                    "title": "Valgorithms/rigmesh-security – Secure Session Replay Window",
+                    "body": "The replay window for SecureSession AEAD has been widened from 64 to 512 packets. This change improves the security and reliability of secure communications by allowing for more robust handling of packet replay attacks. This is a merged change and should be included in the next release."
+                },
+                {
+                    "title": "Valgorithms/rigmesh-android – Network Stability and Feedback Enhancements",
+                    "body": "Several fixes have been made to improve cross-network reliability, including live ABR (Adaptive Bitrate) feedback, handling of VPN EOF (End of File) exits, and better alignment with BSM (Bridge Server Manager). These changes are especially important for users running complex network setups or those using BSM for managing network nodes. The improvements are merged and should be visible in the latest builds."
+                },
+                {
+                    "title": "Valgorithms/rigmesh – Video and Machine Learning Integration",
+                    "body": "The rigmesh project has started integrating the rigmesh-video and rigmesh-ml submodules, which add core video processing, ML model registry, and inference runtime capabilities. These are early-stage integrations and are part of a larger effort to expand rigmesh’s capabilities in media and AI. The features are in progress and will be further developed in upcoming releases.\n\n—\nThe Valithor team"
+                }
+            ],
+            "signoff": "",
+            "published_at": "2026-12-26T23:01:50+00:00"
+        },
+        {
             "key": "2026-12-25",
             "date": "2026-12-25",
             "headline": "Enhanced Network Security and Stability in Rigmesh",
