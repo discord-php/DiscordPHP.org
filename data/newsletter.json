@@ -1,6 +1,48 @@
 {
     "editions": [
         {
+            "key": "2026-12-27",
+            "date": "2026-12-27",
+            "headline": "Enhanced UI and Visuals for Civ13 and Pocket Stronghold",
+            "intro": "Players and developers who use Civ13 and Pocket Stronghold now enjoy a more intuitive and visually rich experience, with improved UI elements, better visual realism, and enhanced game mechanics that make interactions more dynamic and immersive.",
+            "sections": [
+                {
+                    "title": "Civ13 Core – Improved UI and Visuals on the Discord Page",
+                    "body": "The Discord integration for Civ13 now allows the map to automatically adjust to the Tilted View, giving players greater control over how the game is displayed. This change makes the visual experience more intuitive for those who use Discord to engage with the game. A pull request was merged that improves the clarity of certain game elements on the Discord page, making it easier for players to understand what’s happening in the game."
+                },
+                {
+                    "title": "Civ13 Core – Better Handling of Rust Tools on Linux",
+                    "body": "A key improvement was made to locate the `rust_g` tool within the loader’s folders on Linux systems. This change ensures that the tool is found correctly, which improves the build process for Linux users."
+                },
+                {
+                    "title": "Civ13 Core – Enhanced Rocket Ship Visuals",
+                    "body": "Rocket ships now have their own unique pictures, replacing the previous use of the nuclear missile’s image. This change adds visual distinction to the game, making it easier to identify different types of ships."
+                },
+                {
+                    "title": "Civ13 (Main Project) – Outbreak Mechanics and Dead Bodies",
+                    "body": "The Outbreak feature has been expanded to include moving dead bodies that behave like living characters. These bodies now shamble, run, claw, and interact with the environment, making the experience more dynamic and immersive. Additionally, dead bodies now have different appearances based on the character they belonged to, and they retain their looks even after death."
+                },
+                {
+                    "title": "Civ13 (Main Project) – Improved Ada’s Behavior and Prioritization of Needs",
+                    "body": "Ada, the model-driven character, now prioritizes critical needs like food and water over other tasks. This ensures she doesn’t starve while searching for water, making her behavior more realistic and efficient."
+                },
+                {
+                    "title": "Pocket Stronghold 13 – Enhanced UI and Menus for Fortress Mode",
+                    "body": "A new Fortress window has been added, providing a centralized view of the fortress, including its people, orders, squads, and justice system. A Plan page allows players to mark digging, felling, stockpiles, and rooms on a map by dragging, improving planning and organization. The lobby now has large boards, a notice board, and a single Fortress Menu for founding, joining, and adventures. A new Character and Settings window replaces old preference pop-ups, and a catalog of all items people can make is now available with pictures."
+                },
+                {
+                    "title": "Pocket Stronghold 13 – Improved Movement and Behavior of Game Elements",
+                    "body": "Several objects, such as hides on a tanning rack, fermenting demijohns, and compost bins, now move or change while they work. This adds more realism and visual feedback to the game. Shovels and axes now work head-first when viewed from the side, improving the visual accuracy of their use."
+                },
+                {
+                    "title": "Pocket Stronghold 13 – Enhanced Smithing Minigame at the Anvil",
+                    "body": "A new, more interactive smithing minigame has been added to the anvil. Players can strike glowing metal to shape it, with visual feedback on heat, cracks, and the chance of a masterwork result. The game now allows for more precise control over the forging process, with the middle of a spot counting double and cooling metal reducing the room for blows."
+                }
+            ],
+            "signoff": "",
+            "published_at": "2026-12-27T23:01:41+00:00"
+        },
+        {
             "key": "2026-12-26",
             "date": "2026-12-26",
             "headline": "Expanded Network Security and Smarter Tunneling in Rigmesh",
