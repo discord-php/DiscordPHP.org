@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Message Studio — DiscordPHP</title>
+  <meta name="description" content="Visual Discord message, embed, and Components V2 editor with live preview, verified DiscordPHP PHP code generation, webhook testing, and D.PHP bot handoff.">
+  <link rel="icon" href="favicon.ico">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <link rel="stylesheet" href="assets/css/studio.css">
+  <script>try { const t = localStorage.getItem('theme'); if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t; } catch {}</script>
+  <script type="module" src="assets/js/site.js"></script>
+  <script type="module" src="assets/js/studio/app.js"></script>
+  <!-- link-preview: start -->
+  <link rel="canonical" href="https://discordphp.org/studio.html">
+  <meta property="og:site_name" content="DiscordPHP">
+  <meta property="og:title" content="Message Studio — DiscordPHP">
+  <meta property="og:description" content="Visual Discord message, embed, and Components V2 editor with live preview, verified DiscordPHP PHP code generation, webhook testing, and D.PHP bot handoff.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://discordphp.org/studio.html">
+  <meta property="og:image" content="https://discordphp.org/assets/images/discordphp.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="256">
+  <meta property="og:image:height" content="256">
+  <meta property="og:image:alt" content="DiscordPHP logo">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Message Studio — DiscordPHP">
+  <meta name="twitter:description" content="Visual Discord message, embed, and Components V2 editor with live preview, verified DiscordPHP PHP code generation, webhook testing, and D.PHP bot handoff.">
+  <meta name="twitter:image" content="https://discordphp.org/assets/images/discordphp.png">
+  <meta name="twitter:image:alt" content="DiscordPHP logo">
+  <meta name="theme-color" content="#5b4fd6">
+  <script id="discord:component-embed" type="application/json">{"component":{"type":17,"accent_color":5984214,"components":[{"type":9,"components":[{"type":10,"content":"# Message Studio — DiscordPHP\nVisual Discord message, embed, and Components V2 editor with live preview, verified DiscordPHP PHP code generation, webhook testing, and D.PHP bot handoff."}],"accessory":{"type":11,"media":{"url":"https://discordphp.org/assets/images/discordphp.png"},"description":"DiscordPHP logo"}},{"type":14,"spacing":1},{"type":1,"components":[{"type":2,"style":5,"label":"Open Message Studio","url":"https://discordphp.org/studio.html"},{"type":2,"style":5,"label":"Read the guide","url":"https://discord-php.github.io/DiscordPHP/guide/"}]}]}}</script>
+  <!-- link-preview: end -->
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="./"><span class="brand-mark" aria-hidden="true">DP</span>DiscordPHP</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="site-nav" id="site-nav" aria-label="Site">
+        <a href="./">Home</a>
+        <a href="libraries.html">Libraries</a>
+        <a href="ecosystem.html">Releases</a>
+        <a href="guides.html">Guides</a>
+        <a href="studio.html" aria-current="page">Studio</a>
+        <a href="uml/">UML</a>
+        <a href="community.html">Community</a>
+        <a href="newsletter.html">Newsletter</a>
+        <a href="https://github.com/discord-php">GitHub</a>
+      </nav>
+      <button class="theme-toggle" type="button" aria-label="Switch theme">☾</button>
+    </div>
+  </header>
+
+  <main class="studio-main" data-studio-app>
+    <div class="studio-hero">
+      <div class="studio-wrap">
+        <div class="studio-hero-top">
+          <div>
+            <h1>DiscordPHP Message Studio</h1>
+            <p>Build Discord messages, legacy embeds, Components V2 layouts, and static link previews in your browser — with live Discord preview, verified <code>team-reflex/discord-php</code> PHP builder code, webhook testing, and seamless <code>D.PHP</code> bot handoff.</p>
+          </div>
+        </div>
+
+        <div class="studio-toolbar" role="toolbar" aria-label="Studio controls">
+          <div class="st-seg" role="group" aria-label="Message mode">
+            <button type="button" class="st-seg-btn is-active" data-mode="v2" aria-pressed="true">Components V2</button>
+            <button type="button" class="st-seg-btn" data-mode="legacy" aria-pressed="false">Legacy Message</button>
+            <button type="button" class="st-seg-btn" data-mode="link-preview" aria-pressed="false">Link Preview</button>
+          </div>
+
+          <label class="visually-hidden" for="studio-preset">Load preset template</label>
+          <select id="studio-preset" class="st-select" data-preset-select aria-label="Preset template"></select>
+
+          <div class="st-toolbar-group">
+            <button type="button" class="st-btn" data-undo disabled title="Undo">Undo</button>
+            <button type="button" class="st-btn" data-redo disabled title="Redo">Redo</button>
+            <button type="button" class="st-btn" data-open-import>Import URL / JSON</button>
+            <button type="button" class="st-btn" data-reset>Reset</button>
+          </div>
+        </div>
+
+        <div class="studio-meters" data-meters aria-live="polite"></div>
+        <div class="studio-diagnostics" data-diagnostics hidden aria-live="polite"></div>
+
+        <div class="st-seg studio-mobile-tabs" role="group" aria-label="Workspace view">
+          <button type="button" class="st-seg-btn is-active" data-mobile-pane="editor" aria-pressed="true">Editor</button>
+          <button type="button" class="st-seg-btn" data-mobile-pane="preview" aria-pressed="false">Preview</button>
+          <button type="button" class="st-seg-btn" data-mobile-pane="code" aria-pressed="false">Code &amp; Share</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="studio-wrap">
+      <div class="studio-workbench" data-workbench data-mobile-pane="editor">
+        <section class="studio-col-left" aria-label="Visual message editor">
+          <div class="st-stack" data-visual-editor></div>
+        </section>
+
+        <section class="studio-col-right" aria-label="Live preview and code output">
+          <div class="studio-card studio-preview-card">
+            <div class="studio-card-head">
+              <h2>Live Discord Preview</h2>
+              <div class="st-seg" role="group" aria-label="Discord preview theme">
+                <button type="button" class="st-seg-btn is-active" data-preview-theme="dark" aria-pressed="true">Dark</button>
+                <button type="button" class="st-seg-btn" data-preview-theme="light" aria-pressed="false">Light</button>
+              </div>
+            </div>
+            <div class="dc-canvas" data-discord-preview data-dc-theme="dark"></div>
+          </div>
+
+          <div class="studio-card studio-output-card">
+            <div class="studio-tabs" role="tablist" aria-label="Output and delivery">
+              <button type="button" role="tab" class="studio-tab is-active" data-output-tab="php" aria-selected="true">DiscordPHP Code</button>
+              <button type="button" role="tab" class="studio-tab" data-output-tab="json" aria-selected="false">JSON</button>
+              <button type="button" role="tab" class="studio-tab" data-output-tab="bot" aria-selected="false">Share &amp; D.PHP Bot</button>
+              <button type="button" role="tab" class="studio-tab" data-output-tab="webhook" aria-selected="false">Webhook Test</button>
+            </div>
+
+            <div class="studio-tab-body" role="tabpanel" data-output-panel="php">
+              <div class="st-panel-bar">
+                <div class="st-seg" role="group" aria-label="PHP snippet context">
+                  <button type="button" class="st-seg-btn is-active" data-php-target="builder" aria-pressed="true">MessageBuilder</button>
+                  <button type="button" class="st-seg-btn" data-php-target="interaction" aria-pressed="false">Interaction Reply</button>
+                  <button type="button" class="st-seg-btn" data-php-target="channel" aria-pressed="false">Channel Send</button>
+                </div>
+                <button type="button" class="st-btn primary" data-php-copy>Copy PHP</button>
+              </div>
+              <pre class="st-code-pre"><code data-php-code></code></pre>
+              <div data-html-preview-wrap hidden>
+                <div class="st-panel-bar">
+                  <span class="st-field-label">Static HTML <code>&lt;head&gt;</code> embed script</span>
+                  <button type="button" class="st-mini-btn" data-html-preview-copy>Copy Script Tag</button>
+                </div>
+                <pre class="st-code-pre"><code data-html-preview-code></code></pre>
+              </div>
+              <p class="st-muted">Targets <code>team-reflex/discord-php ^10.65</code> (GA Components V2, canonical <code>Discord\Parts\Channel\Message\*</code> namespaces). DiscordPHP bots run server-side via PHP CLI / ReactPHP.</p>
+            </div>
+
+            <div class="studio-tab-body" role="tabpanel" data-output-panel="json" hidden>
+              <div class="st-panel-bar">
+                <span class="st-json-status is-ok" data-json-status>Synced with visual editor</span>
+                <div class="st-mini-actions">
+                  <button type="button" class="st-mini-btn" data-json-format>Format</button>
+                  <button type="button" class="st-mini-btn" data-json-copy>Copy JSON</button>
+                  <button type="button" class="st-mini-btn" data-json-download>Download .json</button>
+                </div>
+              </div>
+              <label class="visually-hidden" for="studio-json-textarea">Discord message JSON</label>
+              <textarea id="studio-json-textarea" class="st-textarea st-json-editor" data-json-editor spellcheck="false"></textarea>
+            </div>
+
+            <div class="studio-tab-body" role="tabpanel" data-output-panel="bot" hidden>
+              <div class="st-field">
+                <span class="st-field-label">Shareable Studio Link (<code>#state=v1…</code> deflate-raw base64url)</span>
+                <div class="st-webhook-row">
+                  <input type="text" class="st-input" data-share-url readonly aria-label="Canonical share URL">
+                  <button type="button" class="st-btn primary" data-share-copy>Copy Link</button>
+                </div>
+                <div class="st-panel-bar">
+                  <span class="st-badge" data-share-len>Calculating…</span>
+                  <button type="button" class="st-mini-btn" data-share-update-hash>Sync Browser URL</button>
+                </div>
+              </div>
+
+              <div class="st-stack" data-bot-commands></div>
+
+              <p class="st-muted">
+                Tip: In Discord with <a href="https://discord.com/oauth2/authorize?client_id=157746770539970560&amp;permissions=0&amp;scope=bot%20applications.commands" data-dphp-install>D.PHP</a> installed, right-click any message → <strong>Apps → Export to Studio</strong> (or run <code>/studio export</code>) to open it directly here.
+              </p>
+            </div>
+
+            <div class="studio-tab-body" role="tabpanel" data-output-panel="webhook" hidden>
+              <div class="st-webhook-notice">
+                <strong>Browser-only &amp; zero stored secrets:</strong> Your webhook URL stays in page memory only and is never written to <code>localStorage</code>, cookies, or share links. For Components V2, <code>?with_components=true</code> is added automatically.
+              </div>
+              <form class="st-stack" data-webhook-form>
+                <div class="st-field">
+                  <label class="st-field-label" for="studio-webhook-url">Discord Webhook URL</label>
+                  <div class="st-webhook-row">
+                    <input id="studio-webhook-url" type="password" class="st-input" data-webhook-url autocomplete="off" spellcheck="false" placeholder="https://discord.com/api/webhooks/<id>/<token>">
+                    <button type="button" class="st-btn" data-webhook-toggle-vis>Show</button>
+                  </div>
+                </div>
+                <div class="st-grid-2">
+                  <label class="st-field">
+                    <span class="st-field-label">Edit Message ID (optional PATCH)</span>
+                    <input type="text" class="st-input" data-webhook-msg-id autocomplete="off" placeholder="Leave blank to POST new">
+                  </label>
+                  <label class="st-field">
+                    <span class="st-field-label">Thread ID (optional)</span>
+                    <input type="text" class="st-input" data-webhook-thread-id autocomplete="off" placeholder="Optional forum/thread ID">
+                  </label>
+                </div>
+                <div class="st-stack" data-webhook-files-wrap hidden>
+                  <span class="st-field-label">Referenced <code>attachment://</code> files</span>
+                  <div class="st-stack" data-webhook-files-list></div>
+                  <label class="st-check">
+                    <input type="checkbox" data-webhook-placeholders checked>
+                    <span>Generate sample text placeholder for any unattached filename</span>
+                  </label>
+                </div>
+                <div class="st-panel-bar">
+                  <button type="submit" class="st-btn primary" data-webhook-submit>Send via Webhook</button>
+                </div>
+                <div class="st-webhook-result" data-webhook-result hidden aria-live="polite"></div>
+              </form>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <dialog class="st-dialog" data-import-dialog>
+      <h3>Import Studio Link or Discord JSON</h3>
+      <p class="st-muted">Paste a <code>studio.html#state=…</code> link from <code>D.PHP</code>, a <code>v1.</code>/<code>v1u.</code> token, or raw Discord message JSON — or choose a <code>.json</code> file.</p>
+      <div class="st-stack" style="margin-top: 0.7rem;">
+        <input type="file" accept=".json,application/json" data-import-file>
+        <textarea class="st-textarea" rows="8" data-import-input placeholder="https://discordphp.org/studio.html#state=v1.…  or  {&quot;flags&quot;: 32768, &quot;components&quot;: […]}" spellcheck="false"></textarea>
+        <p class="st-diag-err" data-import-error hidden></p>
+      </div>
+      <div class="st-dialog-actions">
+        <button type="button" class="st-btn" data-import-cancel>Cancel</button>
+        <button type="button" class="st-btn primary" data-import-apply>Import</button>
+      </div>
+    </dialog>
+
+    <div class="st-toast" data-studio-toast hidden role="status" aria-live="polite"></div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div>
+        <h4>DiscordPHP</h4>
+        <ul>
+          <li><a href="https://github.com/discord-php/DiscordPHP">GitHub</a></li>
+          <li><a href="https://packagist.org/packages/team-reflex/discord-php">Packagist</a></li>
+          <li><a href="https://github.com/discord-php/DiscordPHP/releases">Releases</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Docs</h4>
+        <ul>
+          <li><a href="https://discord-php.github.io/DiscordPHP/guide/">Guide</a></li>
+          <li><a href="https://discord-php.github.io/DiscordPHP/namespaces/discord.html">Class reference</a></li>
+          <li><a href="studio.html">Message Studio</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Community</h4>
+        <ul>
+          <li><a href="https://discord.gg/dphp">Discord server</a></li>
+          <li><a href="https://x.com/dphplibrary">X (@dphplibrary)</a></li>
+          <li><a href="mailto:support@discordphp.org">support@discordphp.org</a></li>
+        </ul>
+      </div>
+      <p class="fineprint">DiscordPHP is an unofficial library, not affiliated with or endorsed by Discord Inc. It is released under the MIT License.</p>
+    </div>
+  </footer>
+</body>
+</html>
