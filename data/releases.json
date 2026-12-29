@@ -1,5 +1,5 @@
 {
-    "generated": "2026-12-28T17:17:22Z",
+    "generated": "2026-12-29T23:02:12Z",
     "projects": {
         "civ13": {
             "release": {
@@ -59,7 +59,10 @@
                 "url": "https://packagist.org/packages/discord-php-helpers/collection"
             },
             "compatibility": {
-                "available": false
+                "available": true,
+                "php": ">=8.4",
+                "discordphp": null,
+                "extensions": []
             }
         },
         "discordphp-bridge": {

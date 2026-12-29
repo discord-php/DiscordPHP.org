@@ -1,6 +1,40 @@
 {
     "editions": [
         {
+            "key": "2026-12-29",
+            "date": "2026-12-29",
+            "headline": "Enhanced Browser Experience for Civ13 and Pocket Stronghold",
+            "intro": "Players and server hosts now have a more intuitive and informative way to track their characters' progress and navigate the game world through new browser page features. These updates improve the overall experience by making it easier to stay engaged with the game and understand what’s happening with their characters.",
+            "sections": [
+                {
+                    "title": "Civ13 (Core & Browser Enhancements)",
+                    "body": "A major update to the Civ13 browser page includes a new \"Rest\" tab that shows what happened while a player was away. This includes time passed, changes in season, wounds, hunger, thirst, and other status updates. The recap is shown once and saved under the character’s profile, helping players keep track of their character’s progress and state when returning. This change improves the overall usability of the browser interface and ensures players can easily manage their characters.\n\nThe browser page now also includes a map that shows the ground the character has seen, allowing players to \"go to\" known locations. The map is built dynamically as the character explores, helping with navigation without needing to save extra data. These features are now merged and available in the latest version, offering a more immersive and interactive way to engage with the game.\n\nThe browser page has been updated to handle leaving and returning to characters more smoothly, with clearer prompts and better error handling. This ensures that players can navigate the game without unexpected issues, making the experience more stable and enjoyable."
+                },
+                {
+                    "title": "Civ13 (Dwarf Fortress & Stronghold Enhancements)",
+                    "body": "Similar to the main Civ13 project, the browser page for the Pocket Stronghold-13 project now includes a \"Rest\" tab that shows what happened while the player was away. This includes time passed, changes in season, and the dwarf’s status. This feature is now merged and available, offering players a more detailed and engaging way to track their character’s progress.\n\nThe browser page for the Pocket Stronghold-13 project now includes a map of the ground the dwarf has seen, allowing players to \"go to\" known locations. This helps with exploration and navigation, making the experience more dynamic and interactive. These features are now merged and ready for use, enhancing the overall gameplay experience."
+                },
+                {
+                    "title": "Civilizationbot",
+                    "body": "The `/civstaff code` command now includes a \"Share\" button, allowing users to share content directly in the channel. The bot also handles follow-up modal submissions more effectively, ensuring that responses are shown correctly in Discord. These changes improve the usability of the bot and make it easier for users to engage with the community and share information."
+                },
+                {
+                    "title": "Byond-Server-Manager",
+                    "body": "A pull request was merged that improved the server management tools, likely enhancing the ability to manage and monitor BYOND servers. While the exact details are not provided, the change is now merged and should improve the user experience for server hosts, making it easier to manage their servers and ensure smooth operation."
+                },
+                {
+                    "title": "civ13.github.io (Website & Documentation)",
+                    "body": "A pull request was merged that updated the website and documentation, likely improving the user experience and clarity of information. The changes are now merged and part of the live site, offering users a more informative and accessible resource."
+                },
+                {
+                    "title": "Valgorithms Server",
+                    "body": "The Valgorithms server has officially launched, with the fortress now open for players. A message was sent announcing the playable link: https://discord-app.valzargaming.com. The community has started engaging, with two messages posted in the #announcements channel and two community messages overall. The #announcements channel is the most active, with two messages from members. This means players can now access the game and start interacting with the community."
+                }
+            ],
+            "signoff": "",
+            "published_at": "2026-12-29T23:01:33+00:00"
+        },
+        {
             "key": "2026-12-27",
             "date": "2026-12-27",
             "headline": "Enhanced UI and Visuals for Civ13 and Pocket Stronghold",
