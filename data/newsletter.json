@@ -1,6 +1,40 @@
 {
     "editions": [
         {
+            "key": "2026-12-30",
+            "date": "2026-12-30",
+            "headline": "Enhanced Browser Usability and Performance in Civ13",
+            "intro": "Players and server hosts now have a more intuitive and responsive browser experience, with improved drag-and-drop functionality, performance optimizations, and clearer feedback for in-game actions. These changes make it easier to manage inventory, interact with the game world, and maintain a smooth experience, especially for those who rely on the browser page for extended gameplay or server management.",
+            "sections": [
+                {
+                    "title": "Improved Browser Page Drag-and-Drop Functionality (Civ13)",
+                    "body": "The browser page now supports drag-and-drop interactions between hands, pockets, bags, and the main interface, enabling more natural item management. Players can now drag items from bare ground or thin objects like cables, and even drag from the Bag tab without needing to open the game client. This change significantly improves usability for those who use the browser for wiring, construction, or inventory management. The update also allows fingers to drag items from side tabs and drop them onto an empty hand in the Bag tab, a feature expected to be implemented soon for Pocket-Stronghold-13.\n\n- Drag-and-drop can now start on bare ground, picking up the nearest item.\n- Thin items like cables can now be dragged and dropped more easily.\n- Drag-and-drop from the Bag tab is now possible without a game client."
+                },
+                {
+                    "title": "Performance Optimizations (Civ13)",
+                    "body": "A series of performance improvements have been released, including lazy daylight, 10x10 micro-slots, and ambient dormancy helpers. These changes reduce memory usage and improve rendering efficiency, especially for large maps and persistent worlds. The updates also include optimizations for time-of-day transitions and on-demand lamp pools, making the game run more smoothly and responsively for players. These optimizations are particularly beneficial for those running large-scale servers or persistent worlds, as they help maintain performance over extended play sessions."
+                },
+                {
+                    "title": "Clarified Messages for Preserve Jars and Jam (Civ13)",
+                    "body": "Messages related to preserve jars and jam spreading now behave correctly even when no jam is present. This change prevents confusion and ensures players receive accurate feedback when interacting with these items, improving the overall user experience. The update addresses a long-standing issue where incorrect messages could mislead players, especially when managing food storage or crafting ingredients."
+                },
+                {
+                    "title": "UI and UI Tooling Improvements (Civ13)",
+                    "body": "The UI bundle was rebuilt, and the `tgui/civ13-tgui.js` file was updated. This likely includes bug fixes and performance tweaks for the user interface, making the game more stable and responsive for players. While the exact changes are not detailed, the update is expected to improve the overall user experience, especially for those who rely on the browser page for frequent interactions or server management tasks."
+                },
+                {
+                    "title": "Core Optimizations and Lazy Daylight (Civ13 Core)",
+                    "body": "The Civ13 core received several performance and efficiency improvements, including lazy daylight, micro-slots, and ambient dormancy helpers. These changes reduce memory usage and improve rendering, especially for large maps and persistent worlds."
+                },
+                {
+                    "title": "Core Bug Fixes (Civ13 Core)",
+                    "body": "A small bug fix was merged that marks the `los_blocker_cell.surface_owner` as owned. While the description is brief, this likely addresses an issue with visibility or ownership in the game world, which could affect players who rely on line-of-sight mechanics or terrain interaction. This fix is expected to improve the accuracy of visibility checks and ensure that ownership is correctly reflected in the game environment, especially in complex or large-scale server setups."
+                }
+            ],
+            "signoff": "",
+            "published_at": "2026-12-31T01:40:52+00:00"
+        },
+        {
             "key": "2026-12-29",
             "date": "2026-12-29",
             "headline": "Enhanced Browser Experience for Civ13 and Pocket Stronghold",
