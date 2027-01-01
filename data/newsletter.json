@@ -1,6 +1,40 @@
 {
     "editions": [
         {
+            "key": "2027-01-01",
+            "date": "2027-01-01",
+            "headline": "Enhanced Naval Realism and Audio Stability in Civ13 and Rigmesh",
+            "intro": "Players of Civ13 now enjoy more precise and realistic ship handling, especially during slow maneuvers and docking, while Rigmesh users benefit from improved audio engine behavior and more stable mixer state persistence. These updates directly improve the experience for those who operate naval vessels or rely on audio routing and monitoring in their workflows.",
+            "sections": [
+                {
+                    "title": "Civ13 – Naval Handling Fixes and Wiki Asset Improvements",
+                    "body": "A major update to Civ13 has refined how ships handle slow movements and obstacle clearance, making docking and maneuvering more realistic. Players using naval vessels now experience smoother stopping and reduced overshoot when moving at \"Dead Slow Ahead,\" and backing away from shore or piers at \"Slow Astern\" no longer triggers unnecessary \"All stop! ... ahead\" warnings due to residual momentum. These changes are especially beneficial for those who enjoy naval combat, exploration, or use modular frame ships with advanced helm systems.\n\nIn addition, the wiki’s image and map assets have been updated to use local files instead of external links, ensuring reliable loading without relying on external servers. Broken links to Flaticon Freepik assets have also been fixed, improving the usability of the wiki for players and contributors. This is particularly useful for those who rely on the wiki for guidance or modding."
+                },
+                {
+                    "title": "Rigmesh – Audio Engine and Mixer Enhancements",
+                    "body": "The native audio engine in Rigmesh is now disabled by default in the `PersistentNodeState`, preventing unnecessary resource usage and ensuring the mixer state is preserved across restarts. Users can still start the audio engine manually if needed, but this change helps reduce overhead and ensures consistent mixer behavior.\n\nAudio mixer settings such as mutes, gains, and device bindings are now saved to a file called `state/audio_mixer.json`, so the mixer state is restored automatically on startup without overwriting user preferences. This is especially helpful for users who frequently adjust their audio settings."
+                },
+                {
+                    "title": "Rigmesh – Security and Performance Improvements",
+                    "body": "Several security-related fixes have been merged into Rigmesh, including precomputing AEAD nonce prefixes, bounding the AuthRateLimiter, and tail-seeking the SignedAuditLog. These changes help prevent potential vulnerabilities and improve the efficiency of security operations, especially in high-throughput environments.\n\nThe transport layer has also been updated to catch exceptions in sync handlers, limit UDP probes, sanitize wire errors, and close sockets properly. This improves the reliability and stability of data transmission, especially in environments with high network traffic or unreliable connections."
+                },
+                {
+                    "title": "Rigmesh – Windows-Specific Fixes",
+                    "body": "Several Windows-specific issues have been addressed in Rigmesh, including fixing false negatives in restricted-token checks, ensuring proper fallback to `proc_terminate` on job cancellation, and improving the handling of Python 3 availability in certain modules. These changes improve the reliability and compatibility of Rigmesh on Windows systems, especially for developers and users who rely on Windows for their workflows."
+                },
+                {
+                    "title": "Rigmesh – Submodule and CLI Improvements",
+                    "body": "Multiple projects in the Rigmesh ecosystem now support umbrella submodule vendor autoload in their CLI tools, making it easier to manage dependencies and ensure the correct versions of libraries are used. This improves the reliability and maintainability of the codebase.\n\nThe CLI tools for Rigmesh projects now support more flexible autoload configurations, helping developers and contributors manage their environments more effectively."
+                },
+                {
+                    "title": "Civ13 – Helm MFD Test and Stability Fixes",
+                    "body": "A recent update to Civ13 fixed issues with the helm MFD test and improved the behavior of bodies falling on turning decks. This ensures that the MFD (Multi-Function Display) works correctly and that characters maintain their posture and orientation when falling or turning on a ship, enhancing the realism of the gameplay.\n\nSeveral other minor issues were also resolved, including stale probes and other edge cases in the game logic. These changes help maintain the stability and consistency of the game, especially for players engaging in complex or long-running scenarios."
+                }
+            ],
+            "signoff": "",
+            "published_at": "2027-01-01T23:10:56+00:00"
+        },
+        {
             "key": "2026-12-31",
             "date": "2026-12-31",
             "headline": "Enhanced Naval Mechanics and Cooperative Mining in Civ13",
