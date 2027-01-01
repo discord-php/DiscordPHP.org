@@ -1,6 +1,36 @@
 {
     "editions": [
         {
+            "key": "2026-12-31",
+            "date": "2026-12-31",
+            "headline": "Enhanced Naval Mechanics and Cooperative Mining in Civ13",
+            "intro": "Players of Civ13 now enjoy more realistic and responsive naval mechanics, with improved ship movement, resource management, and cooperative mining features. These updates significantly enhance gameplay for those who build or operate ships, and offer new opportunities for collaboration in mining operations.",
+            "sections": [
+                {
+                    "title": "Civ13 (Civilization 13) – Naval Ship Mechanics Improved",
+                    "body": "A major update to naval mechanics has been released, bringing improved ship propulsion, hydrodynamic inertia, and tide drift. New features like tug towing, azimuth thrusters, and waterjet drives have been added, along with shipboard desalination and upper-bridge helms. These changes make ship movement more realistic and responsive to water conditions, improving the overall experience for players who operate or design ships. Developers working on naval systems or related mods will also benefit from these more accurate and detailed mechanics.\n\nThe update also includes improvements to how ships manage resources, such as desalination systems that allow for better water management during long voyages. This change ensures that players can sustain their fleets over extended periods without running out of essential supplies. These improvements are now live and should be visible to all players who engage with naval operations."
+                },
+                {
+                    "title": "Civ13 (Civilization 13) – Cooperative Mining Expanded",
+                    "body": "Cooperative mining has been added, allowing multiple miners to work on the same rock wall, floor, or seam. Their progress is shared, and the work is split among them. AI miners now also assist when needed, making the process more efficient and scalable. This change allows players to mine faster and more effectively, especially in large or complex structures. Developers working on mining systems or mods may find this feature useful for creating cooperative mining tools.\n\nThe update also includes bug fixes for mining and falling objects, ensuring that crates or rubble falling through floors no longer cause errors. Glass bottles now burst where they land, and the error handling for falling objects has been improved. These changes make the mining experience more stable and realistic, reducing frustration for players and improving the overall gameplay."
+                },
+                {
+                    "title": "Civ13 (Civilization 13) – CI/CD and Offline Testing Improvements",
+                    "body": "A new procedure has been added for running offline CI tests for BYOND probes. This helps ensure that tests can run without relying on external servers, improving reliability and speed. This change is particularly useful for developers and contributors who run CI tests or use offline environments, as it allows for more stable and efficient testing workflows.\n\nThe update also includes several small bug fixes and performance improvements across the Civ13 codebase, ensuring that the game runs more smoothly and reliably. These changes are now live and should benefit all players and developers who use the Civ13 platform."
+                },
+                {
+                    "title": "Valgorithms/Pocket-Stronghold-13 – Cooperative Mining Added",
+                    "body": "Cooperative mining has been introduced to Pocket-Stronghold-13, allowing multiple miners to work on the same rock wall, floor, or seam. The system splits work and experience among miners, and AI miners now assist when needed. This change allows players to mine faster and more efficiently, especially in large or complex structures.\n\nThe update also includes a unit test fix for cooperative mining, ensuring that tests compare against a solo rock-storey baseline. This change improves the accuracy and reliability of test results, helping developers and testers validate their work more effectively."
+                },
+                {
+                    "title": "Valgorithms/Pocket-Stronghold-13 – Browser Page Improvements",
+                    "body": "The browser page for Pocket-Stronghold-13 now allows dragging items with a finger and dropping them into an empty hand in the Bag tab. This improves usability for touch-based interactions, making it easier for players to manage their inventory and items. Developers working on UI or browser-based tools may find this useful for creating similar interactions.\n\nThe update also includes several small bug fixes and performance improvements across the Pocket-Stronghold-13 codebase, ensuring that the game runs more smoothly and reliably. These changes are now live and should benefit all players and developers using the Pocket-Stronghold-13 platform."
+                }
+            ],
+            "signoff": "",
+            "published_at": "2027-01-01T03:44:16+00:00"
+        },
+        {
             "key": "2026-12-30",
             "date": "2026-12-30",
             "headline": "Enhanced Browser Usability and Performance in Civ13",
